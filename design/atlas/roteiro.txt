@@ -1,0 +1,102 @@
+Comece com três ciclos. Duplique a amplitude e observe que a quantidade de ondas permanece igual.
+Escreva uma manchete com acentos. Compare a quebra em Georgia e em uma fonte sem serifa na mesma largura.
+Aproxime as duas cores até perder a leitura. Volte ao primeiro par que passa na meta de texto comum.
+Desenhe uma diagonal, inverta a trama e confira se a soma de pontos das duas versões é 36.
+Coloque o ângulo em 90° para uma faixa horizontal. Guarde a expressão CSS junto com o uso pretendido.
+A 60 BPM cada pulso dura um segundo. Observe uma volta de quatro pulsos antes de acelerar.
+Gire 90° no eixo vertical e acompanhe qual face ocupa o primeiro plano. Zere a inclinação para uma vista frontal.
+Aumente a escala e tente recuperar a nitidez sem alterar o enquadramento. O foco age independentemente do zoom.
+Suba dois semitons a partir de dó. A sequência deve começar em ré e preservar a qualidade menor do sexto grau.
+Reduza o azul a zero. Ajuste o verde até passar de um tom de laranja para amarelo e registre o código hexadecimal.
+Desenhe uma silhueta que funcione com poucos pontos. No teclado use as setas e a barra de espaço.
+Em 24 FPS, o quadro 72 marca três segundos. Compare a mesma posição na escala de 30 FPS.
+Experimente oito pétalas e ajuste a largura. Cada repetição ocupa 45° mesmo quando as pétalas se sobrepõem.
+Para uma peça vertical, use 9/16 e 1080 de largura. Confira se a altura chega a 1920 pixels.
+Toque o lá na oitava 4, depois na 5. Uma oitava acima dobra a frequência da nota.
+Teste nomes de uma e de duas palavras. Escolha uma moldura que deixe as duas letras se distinguirem.
+Mova a divisão até a metade. Compare o peso da figura em cores e em tons neutros sem alterar a forma.
+Digite o consumo antes da taxa. Confira se o total bate com a conta da mesa antes de dividir entre as pessoas.
+Use 500 g de farinha e compare 60% e 70% de hidratação. Observe quais ingredientes permanecem constantes.
+Com 5 km em 25 minutos o ritmo é 5 minutos por quilômetro. Experimente a mesma duração para outra distância.
+Meça a largura e a altura da parede inteira. Desconte as aberturas apenas uma vez antes de multiplicar pelas demãos.
+Registre uma ferramenta e o local onde foi guardada. Digite uma parte do nome para filtrar o inventário da sessão.
+Veja a partida oferecida para 08h14 e compare com 08h16. A grade é simulada e termina às 22h.
+Para 20 g na proporção 1 para 15, planeje 300 ml no total. A primeira etapa já faz parte desse volume.
+Registre o consumo em quilômetros por litro. Ative a volta somente se ela repetir o mesmo percurso.
+Troque a cultura mantendo a data fixa. As estimativas ajudam a montar um calendário fictício de horta.
+Adicione uma peça por vez. Se passar de 10 kg, retire o último item e confira quanto ficou.
+Em escala 1 para 100, um metro ocupa um centímetro no papel. A régua desenhada é ilustrativa.
+Teste uma jornada das 22h às 06h com uma hora de pausa. O resultado líquido deve ser sete horas.
+Experimente quadrados de 20 cm numa peça de 140 por 90. Faixas incompletas ficam de fora da conta.
+Digite o peso líquido de cada embalagem em gramas. A comparação usa uma base de um quilo.
+Em uma área de 10 m², 20 mm de chuva equivalem a 200 litros brutos. Aqui a perda estimada é de 20%.
+Emita três senhas antes de iniciar as chamadas. Cada chamada retira uma pessoa da fila local.
+Escolha um horário de São Paulo perto da meia-noite e confira o dia indicado no destino.
+Use dois resistores de 60 Ω e confira o equivalente de 30 Ω. O equivalente deve ficar abaixo do menor resistor.
+Use 59 de nota anterior e 58 no exame. A nota não cai. Ao atingir 60 no exame, o limite passa a valer.
+Ligue os extremos do byte para representar 129. Da esquerda para a direita os pesos vão de 128 a 1.
+Experimente catetos 3 e 4. A hipotenusa deve chegar a 5 pela raiz da soma dos quadrados.
+Compare 3/6 com 4/8. Mesmo com setores menores, a metade preenchida permanece a mesma.
+Escolha a capital antes de avançar. Se errar, teste a outra opção e repita a sequência sem consultar as respostas.
+Reduza a excentricidade a zero para ver uma circunferência. Ao aumentar, observe a distância entre foco e centro.
+Diga a tradução em voz alta antes de virar o cartão. Retorne ao inglês e tente lembrar sem olhar a tradução.
+Comece em 5 para visualizar o produto de todos os inteiros até 1. Compare com o caso especial de zero.
+Mova o ponto entre quadrantes mantendo os mesmos valores absolutos das coordenadas. A distância à origem não muda.
+Copie a frase completa com acentos, espaços e pontuação. Corrija o primeiro caractere divergente e continue.
+Ajuste os coeficientes para manter a quantidade de átomos de cada elemento. Procure os menores inteiros positivos.
+Separe 35 unidades em grupos de seis. Compare o tamanho do último grupo com o resto da divisão.
+Com b igual a zero, mova c de negativo para positivo. Veja quando a curva deixa de cruzar o eixo horizontal.
+Digite SOS e compare os blocos curtos e longos. Espaços entre palavras viram barras no resultado.
+Compare a média e a mediana de 1, 2 e 9. Troque 9 por 90 e observe qual medida permanece estável.
+Ligue as duas entradas e compare AND com XOR. A segunda vale um apenas quando as entradas são diferentes.
+Dois jogadores alternam X e O. Vença completando uma linha horizontal, vertical ou diagonal sem deixar o adversário bloquear.
+Cada toque também muda as casas vizinhas em cruz. Comece observando a simetria do painel.
+Toque no centro do alvo. Conte os deslocamentos e tente completar dez acertos com o menor movimento possível.
+Experimente 50 primeiro. A cada resposta descarte a metade do intervalo que não pode conter o número.
+Abra duas cartas de cada vez. Memorize a posição dos símbolos que não formaram pares.
+É permitido retirar de um a três palitos. Observe o que acontece quando sobram quatro para o outro jogador.
+Escolha primeiro uma vogal. Todas as ocorrências da mesma letra são reveladas juntas.
+Some saltos de dois ou três para alcançar exatamente 12. Cair em 4 ou 9 leva de volta à margem inicial.
+Planeje a rota antes de tocar nas setas. Seis passos são suficientes sem atravessar casas bloqueadas.
+Faça uma previsão antes de cada lançamento. Registre o número de acertos em dez tentativas.
+Use cada ficha uma vez. As operações são executadas na ordem dos toques, sem precedência matemática.
+Compare termos consecutivos e tente explicar a regra antes de enviar o próximo valor.
+Selecione primeiro a torre de origem. Um disco grande nunca pode cobrir um menor. Três discos exigem ao menos sete movimentos.
+Escolha pesos cuja soma seja onze. Toque novamente em um peso selecionado para devolvê-lo.
+Registre a soma de cada lançamento. Depois de várias tentativas, compare quantas vezes saiu sete.
+Escolha as palavras na ordem de leitura, começando pela inicial maiúscula. Recomece para testar outra construção.
+Observe o último algarismo antes de classificar. Zero também é par.
+A faixa superior indica a tela. Escolha duas poltronas próximas e retire uma para conferir o subtotal.
+Troque de ambiente mantendo a mesma janela. Compare o papel dos cheios e vazios na composição de cada volume.
+Alterne entre edição impressa e coluna única. Compare o percurso de leitura do primeiro ao segundo parágrafo.
+Escolha um show em cada horário. Outra atração no mesmo horário substitui a anterior para evitar conflito.
+Isole cada camada para examinar como o disco, a diagonal e a linha branca dividem o campo.
+Filtre o cardápio por preferência. Confira a lista completa antes de retornar à seleção mais restrita.
+Leia em voz alta uma linha por vez. Recolha o último verso e observe como muda o ritmo.
+Vire o disco para conferir a duração de cada lado. Os tempos descrevem as faixas, sem reprodução de áudio.
+Avance pela rota até o café. O tempo mostrado é acumulado desde o ponto de partida.
+Escolha um título para a próxima leitura. Trocar de título transfere seu voto em vez de duplicá-lo.
+Escreva uma lembrança curta e assine o cartão. O limite da mensagem é de sessenta caracteres.
+Percorra a história do acervo. Cada parada reúne o ano, o evento e um detalhe do arquivo fictício.
+Mantenha a cor do esmalte e compare as três silhuetas. Anote a altura da peça que cabe no espaço disponível.
+Leia uma fala, oculte o texto e repita de memória. Revele a linha para conferir antes de avançar.
+Alterne a ordem cronológica. Escolha um cartaz para relacionar título, técnica e ano da obra.
+Distribua até oito entradas entre inteira e meia. O total é uma simulação e não emite um bilhete real.
+Deslize lentamente pela faixa de frequência. Cada região revela um fragmento diferente da história.
+Registre uma tarefa e toque no cartão para movê-lo. Após a conclusão, outro toque reabre o item.
+Pause o relógio durante interrupções. Iniciar novamente conserva o tempo anterior até você zerar.
+Digite uma pessoa por linha e rode a escala. Confira quem ficou no primeiro e no último dia útil.
+Classifique a tarefa pela urgência e importância. Uma tarefa importante que pode esperar pertence à agenda.
+Suba uma faixa por vez até acertar a abertura. A posição indicada corresponde à ordem atual.
+Guarde o texto antes de mudar de pasta. Restaurar recupera a última versão da sessão.
+Dê uma saída quando o saldo estiver no mínimo. Observe a quantidade necessária para repor o nível de referência.
+Escolha um prefixo curto e o primeiro número da sequência. Confira a última etiqueta antes de imprimir.
+Acrescente os assuntos na ordem da reunião e ajuste o início. Os horários seguintes são recalculados.
+Marque os dias praticados e encontre a maior sequência sem falhas. Desmarque um dia central para comparar.
+Separe despesas fixas e variáveis. Observe o saldo em reais quando o gasto ultrapassar a entrada.
+Use vírgulas para separar os nomes. Com um número ímpar de pessoas um dos times recebe uma a mais.
+Compare a prévia com a lista original. Diferenças de maiúsculas não criam um novo item.
+Cole um parágrafo e ajuste o ritmo. A duração é arredondada para cima em segundos inteiros.
+Teste um título com acentos e espaços. O resultado é uma sugestão de nome, sem modificar o arquivo.
+Compare duas datas sem incluir o dia da partida. Confira a diferença em semanas e dias.
+Dê mais peso ao preço e depois à qualidade. Observe em qual ponto a opção líder muda.

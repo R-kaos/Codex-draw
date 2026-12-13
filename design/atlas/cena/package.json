@@ -1,0 +1,24 @@
+{
+  "name": "codex-draw-mare",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@types/react": "^19.3.3",
+    "esbuild": "^0.28.2",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "motion": "^15.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "private": true
+}

@@ -36,11 +36,39 @@ def referencias(pedido):
             for _, x in opcoes[:3]]
 
 
+def tecnologia(texto):
+    def tem(*palavras):
+        return any(" "+p+" " in texto for p in palavras)
+    pilha=[]
+    if tem("android","compose","kotlin"):
+        pilha.append("Kotlin e Jetpack Compose")
+    if tem("ios","swiftui","iphone"):
+        pilha.append("SwiftUI")
+    if not pilha or tem("web","site","pagina"):
+        pilha.append("React" if tem("react","reactjs") else "HTML semântico, CSS e JavaScript")
+    if tem("3d","webgl","gltf","glb") and not tem("sem 3d","sem webgl","nao quero 3d"):
+        pilha.append("Three.js e GLTFLoader para web ou renderizador da plataforma, sempre com alternativa estática")
+    if tem("offline","sem internet","sem rede"):
+        pilha.append("Recursos locais e armazenamento testado sem rede")
+    if tem("rolagem","scroll") and not tem("sem animacao","sem animacoes"):
+        pilha.append("ScrollTrigger apenas se houver sincronização de cena")
+    return pilha
+
+
+def aprendizados(texto):
+    path = ROOT / "aprendizado.local.json"
+    if not path.exists():
+        return []
+    dados = json.loads(path.read_text(encoding="utf8"))
+    return [item for item in dados if normalizar(item["termo"]) in texto][-5:]
+
+
 def planejar(pedido):
-    texto = normalizar(pedido)
+    original = texto = normalizar(pedido)
     def contem(termo):
         return bool(termo) and (" " + termo + " ") in texto
 
+    texto = re.sub(r" (?:sem|exceto|nao quero|nao inclua) (?:um |uma |o |a )?([a-z0-9]+) ", " ", texto)
     def pontos(item):
         return sum(len(t.split()) ** 2 for t in item["termos"].split("|") if contem(t))
 
@@ -55,12 +83,15 @@ def planejar(pedido):
     if app and not acertos:
         foco = next(x for x in CATALOGO if x["id"] == "listas")
     estilo = foco["estilo"]
-    if any(map(contem, ["dark", "escuro", "escura"])) and not contem("sem modo escuro"):
+    if any(map(contem, ["dark", "escuro", "escura"])) and " sem modo escuro " not in original:
         estilo = "Noite"
     fundo, tinta, acao, direcao = ESTILOS[estilo]
     return {
         "perfil": foco["id"],
-        "referencias_locais": referencias(pedido),
+        "referencias_locais": referencias(texto),
+        "tecnologias_sugeridas": tecnologia(texto + (" offline " if " sem internet " in original or " sem rede " in original else "")),
+        "regras_confirmadas": aprendizados(texto),
+        "revisar_restricoes": any(k in original for k in (" sem ", " nao ", " exceto ")),
         "outras_hipoteses": [x["id"] for x in acertos[:4] if x != foco],
         "confianca": "revisar intenção" if len(acertos) != 1 else "sugestão por palavra-chave",
         "plataforma": "site e aplicativo" if web and app else "aplicativo" if app else "web responsiva",

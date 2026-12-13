@@ -1,0 +1,100 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas • Codex-draw 05</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1720px;background:#16191a;color:#f5f3ea;font:16px/1.5 system-ui;padding:clamp(12px,2.8vw,48px)}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{padding-bottom:18px;border-bottom:1px solid #434747;font-size:22px;font-weight:700;letter-spacing:-.045em}
+header b{color:#ff8b69}small{font:13px monospace;letter-spacing:.025em;color:#bbbdb9}
+h1{font-size:clamp(30px,4vw,62px);letter-spacing:-.06em;line-height:1;margin:28px 0}
+button,select,input,summary{font:inherit;color:inherit;background:#212526;min-height:46px;border:1px solid #4e5456;border-radius:8px;padding:10px 14px;max-width:100%;cursor:pointer}
+button:hover,summary:hover{border-color:white}
+nav{justify-content:start;margin-bottom:24px;gap:6px}
+button[aria-pressed=true],#download{background:#ff916b;color:#221814;border-color:transparent}
+main{display:grid;grid-template-columns:minmax(244px,26%) minmax(0,1fr);gap:24px}
+aside input,select{width:100%;margin-bottom:10px}#options{overflow:auto;max-height:67vh}
+#options button{border-radius:0;border:0;text-align:left;width:100%;border-top:1px solid #404444;display:block}
+#options button span{margin-right:10px;font:13px monospace}
+#select{display:none}
+iframe{width:100%;height:74vh;min-height:420px;border:none;background:#fff;border-radius:10px}
+#name{font-size:19px;font-weight:bold}footer,.row{margin:0 0 12px}footer{margin-top:10px}
+details{margin:12px 0}textarea{width:100%;height:40vh;font:14px monospace}
+:focus-visible{outline:3px solid #ffb195;outline-offset:2px}
+#stage.expanded{position:fixed;inset:0;z-index:2;padding:10px;background:#141718;overflow:auto}
+.expanded iframe{height:calc(100dvh - 96px)}.expanded #name{display:none}
+#status{font-size:14px}p{max-width:62ch}
+@media(max-width:740px){main{display:block}header{padding-bottom:10px;font-size:18px}h1{display:none}nav{margin:12px 0}nav button{padding:7px 9px;font-size:14px}#options,#name{display:none}#select{display:block}aside{display:grid;grid-template-columns:1fr 1.15fr;gap:6px}aside>*{min-width:0}aside input,select{padding:8px;margin-bottom:6px}iframe{height:62dvh}.row{margin-bottom:6px}.row button{min-width:44px}footer{margin-top:4px}}
+</style>
+<header><span><b>✳</b> Codex-draw</span><small>ATLAS / 05</small></header>
+<h1>Oficina de interfaces</h1>
+<nav aria-label="Bibliotecas"></nav>
+<main><aside><input type="search" placeholder="Pesquisar" aria-label="Pesquisar na seção"><select id="select" aria-label="Escolher exemplo"></select><div id="options"></div></aside>
+<section id="stage">
+<div class="row"><span id="name"></span><small id="count" role="status"></small><div><button id="prev" aria-label="Anterior">←</button> <button id="next" aria-label="Próximo">→</button> <button id="expand">Ampliar</button></div></div>
+<iframe title="Prévia" sandbox="allow-scripts allow-modals allow-downloads"></iframe>
+<footer><button id="download">Baixar</button><button id="extra">Fonte</button><button id="copy">Copiar</button></footer>
+<div id="status" role="status"></div>
+<details id="source"><summary>Ver código</summary><textarea readonly aria-label="Código do arquivo"></textarea></details>
+<details><summary>Sobre a coleção</summary><p>As 102 ferramentas são a base dos sites. Os apps web combinam pares de ferramentas. Componentes, animações e guias usam os mesmos recursos quando faz sentido. A prévia é temporária. Baixe o HTML para usar fora da galeria. O armazenamento em arquivo local depende do navegador.</p></details>
+</section></main>
+<script>/*LIB*/</script>
+<script>/*JS*/</script>
+<script>
+const areas=['Sites','Apps web','Ferramentas','Controles','Ícones','Movimento','3D','Sistemas']
+const terms=projects.map(p=>p.title)
+const labels=[terms,pairs.map(p=>p.title),terms,controls.map(x=>x[0]),icons.map(x=>x[0]),movesets.map(x=>x[0]),Object.keys(campos),pairs.map(p=>p.brand)]
+const $=x=>document.querySelector(x)
+let area=0,rows=[],pos=0,main='',extra='',ext='',suffix='',file=''
+function btn(text,fn){let b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
+function openArea(a){
+ area=a;$('input').value=''
+ $('nav').replaceChildren(...areas.map((x,j)=>{let b=btn(x+' '+labels[j].length,()=>openArea(j));b.setAttribute('aria-pressed',j===a);return b}))
+ filter()
+}
+function normal(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filter(){
+ const options=$('#options'),select=$('#select')
+ rows=[];options.replaceChildren();select.replaceChildren()
+ labels[area].forEach((name,i)=>{
+  const tags=[0,2].includes(area)?projects[i].tags:area===1||area===7?pairs[i].goal:''
+  if(!normal(name+' '+serial(i)+' '+tags).includes(normal($('input').value.trim())))return
+  const j=rows.push(i)-1,b=btn('',()=>show(j));b.innerHTML='<span>'+serial(i)+'</span>'+name
+  options.append(b);select.add(new Option(serial(i)+' '+name))
+ })
+ $('#stage').hidden=!rows.length
+ if(rows.length)show(0)
+ else{select.add(new Option('Sem resultados'));options.textContent='Tente outro termo';$('iframe').srcdoc=''}
+}
+function show(n){
+ pos=(n+rows.length)%rows.length
+ const i=rows[pos],title=labels[area][i]
+ $('#select').selectedIndex=pos
+ Array.from($('#options').children).forEach((x,j)=>x.setAttribute('aria-pressed',j===pos))
+ const active=$('#options').children[pos]
+ $('#options').scrollTop=active.offsetTop-$('#options').firstChild.offsetTop-120
+ $('#name').textContent=title;$('#count').textContent=(pos+1)+' / '+rows.length
+ $('#source').open=false;$('#status').textContent=''
+ ext='html';extra='';let preview
+ if(area<2)main=product(i,area===1)
+ if(area===2){main=mini(i);ext='js';preview=projects[i].html;extra=preview;suffix='html';$('#status').textContent='Módulo ES · use <cd-tool-'+serial(i)+'></cd-tool-'+serial(i)+'> depois de importar o arquivo.'}
+ if(area===3)main=control(i)
+ if(area===4){main=icon(i);ext='svg';preview=sheet(title,basics+'body{display:grid;place-items:center;height:100vh}svg{width:230px;height:230px}',main)}
+ if(area===5){main=gesture(i);ext='css';preview=sheet(title,basics+'body{display:grid;place-items:center;height:95vh;background:#131e2d;color:#ffd5a1}div{font:60px Georgia}'+main,'<div class="cd'+serial(i)+'">'+title+'</div><button>Repetir</button>',"document.querySelector('button').onclick=()=>document.querySelector('div').getAnimations().forEach(x=>{x.cancel();x.play()})")}
+ if(area===6){main=effect(i);extra=shader(title,Object.keys(finishes)[i%5]);suffix='frag'}
+ if(area===7){main=handbook(i);extra=system(i).css;suffix='css'}
+ file='cd-'+normal(areas[area]).replaceAll(' ','-')+'-'+serial(i)
+ $('iframe').title=title;$('iframe').srcdoc=preview||main
+ $('textarea').value=main;$('#download').textContent='Baixar '+ext.toUpperCase()
+ $('#extra').hidden=!extra;$('#extra').textContent='Baixar '+suffix.toUpperCase()
+}
+function save(data,ext){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([data],{type:'application/octet-stream'}));a.download=file+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+$('#download').onclick=()=>save(main,ext)
+$('#extra').onclick=()=>save(extra,suffix)
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(main);$('#status').textContent='Copiado'}catch{$('#source').open=true;$('textarea').select();$('#status').textContent='Use Copiar no menu do dispositivo.'}}
+$('#prev').onclick=()=>show(pos-1);$('#next').onclick=()=>show(pos+1)
+$('#expand').onclick=()=>$('#expand').textContent=$('#stage').classList.toggle('expanded')?'Reduzir':'Ampliar'
+$('#select').onchange=()=>show($('#select').selectedIndex)
+$('input').oninput=filter;openArea(0)
+</script></html>

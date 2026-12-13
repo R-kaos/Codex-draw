@@ -1,0 +1,52 @@
+1 6|Oscilador|Onda e pulso|Painel de instrumentos • waveform grande, canal de ritmo estreito|Preserve a escala da onda durante a edição.|Compare ciclos e pulsação sem confundir BPM com frequência de áudio.
+2 16|Grifo|Identidade tipográfica|Caderno de espécimes • amostra e assinatura em sequência|Teste iniciais largas e nomes compostos.|Escolha uma família legível antes de reduzir a marca às iniciais.
+3 5|Clareza|Cor e leitura|Provador de superfícies • contraste à esquerda, atmosfera à direita|Informe a razão junto à classificação.|Avalie as duas extremidades do gradiente antes de sobrepor texto.
+4 13|Trama|Arte modular|Ateliê • quadrícula contida e palco circular|Destaque a seleção sem cobrir o desenho.|Compare repetição em grade e repetição polar.
+7 28|Maquete|Volume e escala|Prancheta técnica • objeto central e régua adjacente|Mostre a unidade junto da medida.|Use a escala para planejar o papel e o cubo para estudar orientação.
+8 14|Visor|Linguagem fotográfica|Visor panorâmico • recorte acima dos controles|Separe nitidez de tamanho.|Defina o formato final e só então experimente o desfoque.
+9 15|Tônica|Harmonia prática|Estante musical • cifras acima do teclado|Diferencie acorde de nota isolada.|Transponha uma sequência e encontre a nota fundamental no teclado.
+10 11|Mosaico|Paleta e pixel|Laboratório de cor • seletor e matriz modular|Mantenha os limites das células visíveis.|Anote o hexadecimal e faça um esboço monocromático do ícone.
+12 82|Claquete|Ensaios de cena|Roteiro numerado • falas em largura de leitura|Mantenha o quadro de referência visível.|Divida a cena em falas e estime quantos quadros cada uma ocupa.
+17 73|Verniz|Processos gráficos|Mesa de luz • imagens grandes, notas laterais|A comparação precisa funcionar sem arrastar.|Isole a massa e o corte antes de julgar a mudança de cor.
+18 74|Comanda|Mesa compartilhada|Carta de restaurante • linhas de preço e recibo|Não esconda a taxa de serviço.|Escolha pratos, some os preços e digite o total na divisão.
+19 24|Desjejum|Cozinha por proporção|Ficha de preparo • ingredientes alinhados, método curto|Não misture gramas e mililitros.|Ajuste farinha e café separadamente para a quantidade de convidados.
+20 95|Cadência|Diário de treino|Faixa esportiva • ritmo em destaque e semana compacta|Mantenha a série legível sem cor.|Calcule o ritmo e marque os dias de prática.
+21 30|Reforma|Medidas de superfície|Ordem de trabalho • medidas em pares, visual de aproveitamento|Diferencie área contínua de peças inteiras.|Desconte vãos na pintura e considere sobras ao cortar material.
+22 93|Estante|Acervo doméstico|Arquivo • campos de localização e folhas de etiqueta|A impressão exclui controles.|Registre um objeto e associe uma etiqueta ao local.
+23 77|Caminho|Roteiro urbano|Diário de percurso • estações e linha de passos|Deixe explícito o sentido da viagem.|Some a caminhada ao horário de saída antes de consultar a partida fictícia.
+25 27|Trecho|Preparar a viagem|Bilhete rodoviário • custo e franquia em capítulos|Sinalize o excesso com texto.|Calcule a viagem de volta e confira a bagagem antes de fechar a mala.
+26 32|Quintal|Horta e captação|Calendário de campo • datas grandes, reservatório vertical|Mostre hipóteses de rendimento.|Registre a janela estimada de colheita e simule o volume de chuva.
+29 88|Rodízio|Equipe e jornada|Quadro de equipe • dias em linhas e turno em detalhe|Destaque viradas de dia.|Distribua as responsabilidades e calcule a duração líquida do turno.
+31 92|Reposição|Compra de insumos|Painel de almoxarifado • nível antes da cotação|Mostre custo por unidade.|Descubra o que falta e compare embalagens por quilo.
+33 69|Bilheteria|Atendimento no cinema|Saguão • senha de grande porte e planta numerada|Assentos ocupados permanecem indisponíveis.|Chame uma senha e simule a escolha dos lugares.
+34 94|Meridiano|Reuniões remotas|Agenda internacional • horas tabulares e pauta sequencial|Repita a data quando mudar o dia.|Converta o horário de início e monte a pauta na hora local.
+35 51|Bancada|Eletrônica básica|Bancada didática • esquema ao lado da resposta|Identifique estado lógico por número.|Compare resistência equivalente com a saída de uma porta lógica.
+36 86|Boletim|Plano de estudos|Secretaria • resultado com memória de cálculo e quadro de tarefas|Não confunda simulação com registro oficial.|Simule a recuperação e crie tarefas para os temas que faltam.
+37 49|Pulso|Códigos discretos|Terminal • palavra binária e fita de sinais|Use fonte que distingue zero e letra O.|Experimente representar valores com bits e mensagens com sinais.
+38 44|Coordenada|Geometria no plano|Folha quadriculada • desenho acima da interpretação|Mantenha escalas explícitas.|Compare a distância à origem com a hipotenusa de mesmos catetos.
+39 47|Partilha|Frações e grupos|Caderno de matemática • círculo e fichas discretas|Mostre o resto mesmo quando for zero.|Relacione uma parte do círculo com uma divisão em grupos.
+40 42|Passaporte|Geografia e idioma|Cartões de estudo • pergunta central, resposta revelada|Evite antecipar a solução.|Alterne entre lembrar capitais e traduzir palavras.
+41 48|Cônicas|Curvas em movimento|Observatório • plano profundo e equação em rodapé|Não distorça os eixos para preencher espaço.|Compare uma órbita fechada e a abertura de uma parábola.
+43 62|Produto|Operações em cadeia|Lousa numérica • expressão e fichas táteis|Marque operações consumidas.|Expanda um fatorial e tente produzir o mesmo total com fichas.
+45 67|Enunciado|Escrita e revisão|Oficina de língua • frase com respiro e palavras móveis|Preserve acentos e pontuação.|Treine a sequência das palavras e a cópia exata.
+46 65|Equivalência|Conservação e equilíbrio|Balança • dois lados com o mesmo peso visual|Mostre em qual unidade ocorre o equilíbrio.|Compare a igualdade de massas com a contagem de átomos.
+50 66|Amostra|Estatística experimental|Boletim de dados • amostra, distribuição e síntese|Não atribua probabilidade observada a poucas rodadas.|Registre as somas dos dados e digite a sequência no analisador.
+52 57|Duelo|Jogos para dois|Mesa de duelo • tabuleiro ou palitos com turno destacado|Informe o vencedor antes do reinício.|Alterne estratégia espacial e contagem regressiva entre duas pessoas.
+53 64|Chaves|Raciocínio espacial|Sala de enigmas • mecanismos centrais, instrução próxima|Mostre a peça escolhida.|Experimente resolver o painel e a torre em poucos movimentos.
+54 87|Reflexo|Desafio cronometrado|Arena • alvo com margem, relógio de alta leitura|Preserve o tempo ao mudar de aba.|Inicie o cronômetro e volte a ele depois dos dez toques.
+55 63|Indício|Descoberta de números|Caderno de pistas • tentativa seguida de resposta imediata|Nunca revele a solução antes da tentativa.|Primeiro reduza o intervalo, depois identifique a regra da série.
+56 58|Lembrança|Memória visual e verbal|Mesa de memória • pares e espaços de letras|Mantenha tentativas anteriores acessíveis.|Combine símbolos e depois use uma pista para lembrar a palavra.
+59 60|Travessia|Caminhos e saltos|Trilha • casas numeradas e destino identificável|Deixe obstáculos reconhecíveis sem cor.|Compare uma rota linear com outra de duas dimensões.
+61 68|Alternância|Sorte e paridade|Arcade • ficha central e resposta binária|Diferencie acaso de regra determinística.|Uma previsão depende da sorte e a outra da divisão por dois.
+70 81|Matéria|Interiores e objetos|Mostruário • perspectiva ampla e peça isolada|Use luz para comunicar volume.|Compare proporções do ambiente e da peça escolhida.
+71 75|Caderno|Leitura editorial|Suplemento • manchete, colunas e verso isolado|Modos de leitura preservam a ordem.|Leia uma crônica de dois modos e abra um poema linha a linha.
+72 84|Camarim|Programação e ingresso|Programa cultural • horários e canhoto destacados|Não apresente bilhete fictício como compra.|Escolha uma atração por horário e estime o custo do grupo.
+76 90|Sulco|Sequência musical|Encartes • disco em destaque, lista ordenável|Mostre posição junto ao nome.|Examine os lados de um disco e monte a ordem de uma apresentação.
+78 99|Leitores|Clube do livro|Estante • capa, votação e estimativa de tempo|Mostre o ritmo usado no cálculo.|Escolha uma leitura e estime a duração de um trecho.
+79 83|Correio|Referências gráficas|Mural • série de cartazes e prova do postal|Reserve área livre para a assinatura.|Estude a distribuição tipográfica e escreva uma mensagem breve.
+80 101|Época|Datas e intervalos|Linha histórica • ano dominante e distância em dias|Descreva o sentido da contagem.|Percorra o arquivo fictício e compare duas datas no calendário.
+85 91|Sintonia|Caderno de escuta|Diário de rádio • sintonia e notas por assunto|Diferencie narrativa de áudio real.|Encontre um fragmento da história e registre uma impressão.
+89 102|Critério|Priorizar escolhas|Painel de decisão • urgência antes dos pesos|Indique a influência de cada critério.|Classifique a tarefa e compare duas alternativas de execução.
+96 31|Reserva|Planejar gastos|Extrato visual • saldo seguido de comparação|Sinalize déficit em texto.|Confira o saldo antes de comparar o custo por quilo.
+97 88|Mutirão|Grupos e responsabilidades|Painel de times • listas paralelas e responsáveis diários|Mantenha nomes longos legíveis.|Sorteie equipes e distribua o trabalho de cada dia.
+98 100|Acervo|Higiene de arquivos|Bancada de texto • prévia antes da alteração|Nunca altere arquivos do usuário sem ação explícita.|Remova nomes repetidos e transforme cada título em um nome de arquivo.

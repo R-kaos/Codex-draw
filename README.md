@@ -1,6 +1,16 @@
-# Codex-draw · RKAOS Design Engine 0.4.0
+# Codex-draw · RKAOS Design Engine 0.5.0
 
 Um guia de projeto para agentes que recebem pedidos curtos em português. O agente usa o contexto do produto para escolher uma direção, implementar a interação principal e conferir o resultado. A biblioteca funciona localmente. O planejador usa regras de texto e não treina um modelo.
+
+## Atlas 05 · galeria portátil
+
+[Inventário e limites](design/atlas/README.md) · [Índice](design/atlas/indice.md) · [Referências](design/atlas/referencias.md) · [Cena 3D](design/atlas/cena/src/main.jsx)
+
+A nova coleção estende os 102 estudos com roteiros, registros locais, 52 combinações de aplicativos web e kits de interface. Também inclui animações e componentes em formatos reutilizáveis. Os arquivos gerados ficam fora do Git. Para montar a galeria local sem dependências 3D adicionais, use Python 3.11+ e Node 20+ na raiz:
+
+    python design/atlas/gerar.py
+
+Abra design/atlas/dist/Atlas.html. A cena adicional Maré de luz tem etapas de build próprias no inventário. O código dos 102 projetos originais permanece disponível abaixo.
 
 ## Coleção 04 · 102 projetos independentes
 

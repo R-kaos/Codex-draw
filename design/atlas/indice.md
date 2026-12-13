@@ -1,0 +1,272 @@
+# Índice portátil
+
+O número de cada item corresponde ao nome de arquivo na respectiva pasta do ZIP.
+
+## Sites, ferramentas, símbolos e movimento
+
+- 001 · Esculpir o som · onda · ondular
+- 002 · Prova de tipos · tipo · compor
+- 003 · Contraste de cores · contraste · contrastar
+- 004 · Tecelagem digital · tecido · entrelaçar
+- 005 · Luz em dois tons · degrade · tingir
+- 006 · Marcar o tempo · metro · marcar
+- 007 · Caixa em perspectiva · cubo · virar
+- 008 · Simular o foco · foco · focar
+- 009 · Transpor acordes · musica · subir tom
+- 010 · Misturar luz · gota · pingar
+- 011 · Compor um ícone · pixel · pixelar
+- 012 · Linha do tempo · tempo · rebobinar
+- 013 · Rosácea polar · flor · florescer
+- 014 · Enquadrar a cena · corte · recortar
+- 015 · Piano de bolso · piano · teclar
+- 016 · Monograma · letra · assinar
+- 017 · Revelar a gravura · revelar · cortina
+- 018 · Dividir a conta · conta · recibo
+- 019 · Pão da casa · pao · crescer
+- 020 · Ritmo de corrida · corrida · correr
+- 021 · Pintura sem sobra · pintura · pintar
+- 022 · Onde guardei? · chave · girar chave
+- 023 · Próxima partida · trem · chegada
+- 024 · Café filtrado · cafe · vapor
+- 025 · Custo da estrada · auto · frear
+- 026 · Quando colher? · broto · brotar
+- 027 · Limite de bagagem · mala · balançar
+- 028 · Caber no papel · regua · estender
+- 029 · Banco de horas · relogio · ponteiro
+- 030 · Plano de corte · tesoura · tesoura
+- 031 · Comparar embalagens · cesta · cesta
+- 032 · Água de chuva · chuva · chover
+- 033 · Fila de atendimento · fila · senha
+- 034 · Fuso de encontro · globo · meridiano
+- 035 · Resistores em paralelo · resistor · pulso elétrico
+- 036 · Simular recuperação · escola · formatura
+- 037 · Contador binário · binario · bit
+- 038 · Triângulo retângulo · triangulo · traçar
+- 039 · Partes de um todo · fatia · fatiar
+- 040 · Capitais do mundo · local · pino
+- 041 · Órbita ideal · planeta · orbitar
+- 042 · Inglês de bolso · idioma · traduzir
+- 043 · Abrir o produto · produto · cruzar
+- 044 · Plano cartesiano · eixos · eixos
+- 045 · Treino de escrita · lapis · escrever
+- 046 · Balancear a água · laboratorio · agitar
+- 047 · Divisão euclidiana · dividir · divisor
+- 048 · Parábola · curva · parábola
+- 049 · Código Morse · morse · sinal
+- 050 · Média e mediana · grafico · dados
+- 051 · Portas lógicas · logica · circuito
+- 052 · Três em linha · velha · jogada
+- 053 · Apague o painel · luz · acender
+- 054 · Acerte dez · alvo · mirar
+- 055 · Número secreto · cadeado · destravar
+- 056 · Pares ocultos · cartas · distribuir
+- 057 · Retire os palitos · palitos · alinhar
+- 058 · Palavra escondida · ajuda · perguntar
+- 059 · Atravesse o rio · salto · saltar
+- 060 · Rota mínima · rota · desviar
+- 061 · Cara ou coroa · moeda · moeda
+- 062 · Faça vinte e quatro · soma · somar
+- 063 · Complete o padrão · padrao · encadear
+- 064 · Torres de Hanói · torre · empilhar
+- 065 · Pesos iguais · balanca · equilibrar
+- 066 · Dois dados · dado · rolar
+- 067 · Ordene a frase · texto · frase
+- 068 · Par ou ímpar? · par · alternar
+- 069 · Última sessão · filme · projetor
+- 070 · Casas do litoral · casa · construir
+- 071 · Jornal da manhã · jornal · manchete
+- 072 · Palcos da noite · palco · palco
+- 073 · Exposição em camadas · camadas · camadas
+- 074 · Menu de estação · menu · servir
+- 075 · Poema dobrável · pena · pena
+- 076 · Lado B · vinil · vinil
+- 077 · A pé pelo centro · mapa · desdobrar
+- 078 · Clube de leitura · livro · livro
+- 079 · Postal da serra · postal · enviar
+- 080 · Mapa das eras · historia · arquivo
+- 081 · Catálogo de peças · vaso · tornear
+- 082 · Ensaio aberto · cena · cena
+- 083 · Coleção de cartazes · mural · montagem
+- 084 · Festival de inverno · ingresso · destacar
+- 085 · Rádio de histórias · radio · sintonia
+- 086 · Mesa de trabalho · kanban · colunas
+- 087 · Cronômetro de sessão · cronometro · iniciar
+- 088 · Escala da equipe · equipe · reunir
+- 089 · Urgente ou importante? · urgente · alertar
+- 090 · Fila de reprodução · lista · reproduzir
+- 091 · Notas por assunto · nota · anotar
+- 092 · Estoque mínimo · estoque · carga
+- 093 · Etiquetas numeradas · etiqueta · preço
+- 094 · Pauta por duração · pauta · folhear
+- 095 · Sete dias · habito · confirmar
+- 096 · Orçamento do mês · extrato · alta
+- 097 · Sorteio de equipes · sorteio · misturar
+- 098 · Limpar duplicatas · duplicado · mesclar
+- 099 · Contador de leitura · paragrafo · parágrafo
+- 100 · Nomes para arquivos · arquivo · salvar
+- 101 · Contagem regressiva · calendario · data
+- 102 · Decisão ponderada · bussola · orientar
+
+## Apps e sistemas
+
+- 001 · Oscilador · Onda e pulso · ferramentas 1 6
+- 002 · Grifo · Identidade tipográfica · ferramentas 2 16
+- 003 · Clareza · Cor e leitura · ferramentas 3 5
+- 004 · Trama · Arte modular · ferramentas 4 13
+- 005 · Maquete · Volume e escala · ferramentas 7 28
+- 006 · Visor · Linguagem fotográfica · ferramentas 8 14
+- 007 · Tônica · Harmonia prática · ferramentas 9 15
+- 008 · Mosaico · Paleta e pixel · ferramentas 10 11
+- 009 · Claquete · Ensaios de cena · ferramentas 12 82
+- 010 · Verniz · Processos gráficos · ferramentas 17 73
+- 011 · Comanda · Mesa compartilhada · ferramentas 18 74
+- 012 · Desjejum · Cozinha por proporção · ferramentas 19 24
+- 013 · Cadência · Diário de treino · ferramentas 20 95
+- 014 · Reforma · Medidas de superfície · ferramentas 21 30
+- 015 · Estante · Acervo doméstico · ferramentas 22 93
+- 016 · Caminho · Roteiro urbano · ferramentas 23 77
+- 017 · Trecho · Preparar a viagem · ferramentas 25 27
+- 018 · Quintal · Horta e captação · ferramentas 26 32
+- 019 · Rodízio · Equipe e jornada · ferramentas 29 88
+- 020 · Reposição · Compra de insumos · ferramentas 31 92
+- 021 · Bilheteria · Atendimento no cinema · ferramentas 33 69
+- 022 · Meridiano · Reuniões remotas · ferramentas 34 94
+- 023 · Bancada · Eletrônica básica · ferramentas 35 51
+- 024 · Boletim · Plano de estudos · ferramentas 36 86
+- 025 · Pulso · Códigos discretos · ferramentas 37 49
+- 026 · Coordenada · Geometria no plano · ferramentas 38 44
+- 027 · Partilha · Frações e grupos · ferramentas 39 47
+- 028 · Passaporte · Geografia e idioma · ferramentas 40 42
+- 029 · Cônicas · Curvas em movimento · ferramentas 41 48
+- 030 · Produto · Operações em cadeia · ferramentas 43 62
+- 031 · Enunciado · Escrita e revisão · ferramentas 45 67
+- 032 · Equivalência · Conservação e equilíbrio · ferramentas 46 65
+- 033 · Amostra · Estatística experimental · ferramentas 50 66
+- 034 · Duelo · Jogos para dois · ferramentas 52 57
+- 035 · Chaves · Raciocínio espacial · ferramentas 53 64
+- 036 · Reflexo · Desafio cronometrado · ferramentas 54 87
+- 037 · Indício · Descoberta de números · ferramentas 55 63
+- 038 · Lembrança · Memória visual e verbal · ferramentas 56 58
+- 039 · Travessia · Caminhos e saltos · ferramentas 59 60
+- 040 · Alternância · Sorte e paridade · ferramentas 61 68
+- 041 · Matéria · Interiores e objetos · ferramentas 70 81
+- 042 · Caderno · Leitura editorial · ferramentas 71 75
+- 043 · Camarim · Programação e ingresso · ferramentas 72 84
+- 044 · Sulco · Sequência musical · ferramentas 76 90
+- 045 · Leitores · Clube do livro · ferramentas 78 99
+- 046 · Correio · Referências gráficas · ferramentas 79 83
+- 047 · Época · Datas e intervalos · ferramentas 80 101
+- 048 · Sintonia · Caderno de escuta · ferramentas 85 91
+- 049 · Critério · Priorizar escolhas · ferramentas 89 102
+- 050 · Reserva · Planejar gastos · ferramentas 96 31
+- 051 · Mutirão · Grupos e responsabilidades · ferramentas 97 88
+- 052 · Acervo · Higiene de arquivos · ferramentas 98 100
+
+## Controles
+
+- 001 · Acordeão exclusivo
+- 002 · Confirmação modal
+- 003 · Filtro instantâneo
+- 004 · Medidor de caracteres
+- 005 · Grupo triestado
+- 006 · Contador limitado
+- 007 · Seletor de mês
+- 008 · Texto reversível
+- 009 · Desfazer exclusão
+- 010 · Copiador
+- 011 · Ordenar tabela
+- 012 · Paginação
+- 013 · Aviso dispensável
+- 014 · Validador de endereço
+- 015 · Upload com prévia
+- 016 · Anexos com limite
+- 017 · Entrada de marcadores
+- 018 · Notas com estrelas
+- 019 · Escala monetária
+- 020 · Amostra de fonte
+- 021 · Ampliação de leitura
+- 022 · Régua de opacidade
+- 023 · Balanço de colunas
+- 024 · Alternar orientação
+- 025 · Faixa de preço
+- 026 · Atalho de teclado
+- 027 · Mensagem com envio
+- 028 · Lista de favoritos
+- 029 · Seletor dependente
+- 030 · Sugestão de locais
+- 031 · Formulário por etapas
+- 032 · Campo de busca expansível
+- 033 · Cartão virável
+- 034 · Aprovar com gesto duplo
+- 035 · Estado de carregamento
+- 036 · Pausa de animação
+- 037 · Campo de duração
+- 038 · Data posterior
+- 039 · Validação de código
+- 040 · Seletor de tema
+- 041 · Barra de progresso
+- 042 · Iniciais de perfil
+- 043 · Seletor de cor
+- 044 · Índice alfabético
+- 045 · Comparador de valores
+- 046 · Copiar entre campos
+- 047 · Agrupar por categoria
+- 048 · Avanço de galeria
+- 049 · Exportação de texto
+- 050 · Realce de palavra
+- 051 · Termos recolhíveis
+
+## Formas 3D
+
+- 001 · Planeta
+- 002 · Bloco
+- 003 · Rosca
+- 004 · Pílula
+- 005 · Octaedro
+- 006 · Coluna
+- 007 · Caixa oca
+- 008 · Lua
+- 009 · Orbe partido
+- 010 · Tubo
+- 011 · Canal
+- 012 · Cúpula
+- 013 · Meia lua
+- 014 · Bipirâmide
+- 015 · Pirâmide
+- 016 · Cone
+- 017 · Lente
+- 018 · Disco
+- 019 · Barril
+- 020 · Ampulheta
+- 021 · Raiz
+- 022 · Espiral
+- 023 · Escada
+- 024 · Janela
+- 025 · Cruz
+- 026 · Tripé
+- 027 · Díptico
+- 028 · Quadrante
+- 029 · Molécula
+- 030 · Contas
+- 031 · Pérola
+- 032 · Gaiola
+- 033 · Corrente
+- 034 · Óculos
+- 035 · Gota
+- 036 · Trança
+- 037 · Superelipse
+- 038 · Diamante
+- 039 · Hexágono
+- 040 · Prisma
+- 041 · Dupla concha
+- 042 · Maçã
+- 043 · Coral
+- 044 · Ondina
+- 045 · Lâminas
+- 046 · Favo
+- 047 · Sela
+- 048 · Flor
+- 049 · Vórtice
+- 050 · Gyroid
+- 051 · Esqueleto
+- 052 · Portal

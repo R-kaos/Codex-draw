@@ -10,7 +10,7 @@ if agent.is_symlink() or guide.is_symlink():
 if guide.exists():
     sys.exit('Pasta existente preservada. Confira a versão instalada.')
 notes = (base/'AGENTS.md').read_text(encoding='utf8').replace('design/', 'rkaos-design/')
-shutil.copytree(base/'design', guide, ignore=shutil.ignore_patterns('__pycache__'))
+shutil.copytree(base/'design', guide, ignore=shutil.ignore_patterns('__pycache__','node_modules','dist','Mare.html','LICENCAS.txt','Atlas.zip','aprendizado.local.*'))
 with agent.open('a', encoding='utf8') as file:
     file.write('\n\n'+notes)
 print('Guia instalado em',dest)

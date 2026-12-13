@@ -47,3 +47,8 @@ print(f'OK • {len(casos)} pedidos, {len(ESTILOS)} paletas, instalação e repe
 assert 'cine-aurora' in planejar('site de cinema com assentos')['referencias_locais'][0]['arquivo']
 assert '035-' in planejar('resistores em paralelo')['referencias_locais'][0]['arquivo']
 assert not planejar('faz um site')['referencias_locais']
+
+from design.planejar import tecnologia, normalizar
+assert len(tecnologia(normalizar("app Android e iOS offline")))==3
+assert not any('Three' in x for x in planejar('site sem 3D')['tecnologias_sugeridas'])
+assert planejar('painel sem chat')['perfil']=='dados'
