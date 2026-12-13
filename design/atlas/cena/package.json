@@ -4,12 +4,16 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "node build.cjs"
+    "build": "node build.cjs",
+    "movimento": "python3 movimento/instalar.py && node movimento/build.cjs",
+    "test:movimento": "python3 movimento/testar.py"
   },
   "keywords": [],
   "author": "",
   "type": "commonjs",
   "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/fraunces": "5.3.2",
     "@react-three/fiber": "^9.8.2",
     "@types/react": "^19.3.3",
     "esbuild": "^0.28.2",

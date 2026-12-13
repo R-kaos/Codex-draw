@@ -5,12 +5,11 @@ import * as THREE from 'three'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 import {useThree} from '@react-three/fiber'
-import gsap from 'gsap'
-import {ScrollTrigger} from 'gsap/ScrollTrigger'
-import Lenis from 'lenis'
+import {useMotion,useScroll} from './motion'
 import {motion} from 'motion/react'
-gsap.registerPlugin(ScrollTrigger)
-const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches
+function story(gsap,select){
+  gsap.fromTo(select('.story'),{opacity:.2,y:42},{opacity:1,y:0,scrollTrigger:{trigger:select('.story')[0],scrub:true,start:'top bottom',end:'top 62%'}})
+}
 function Sculpture({model,spin,angle}){
  const g=useRef(),dust=useRef(),{camera,gl}=useThree()
  const points=React.useMemo(()=>Float32Array.from({length:1350},()=>Math.random()*8-4),[])
@@ -43,15 +42,12 @@ function Sculpture({model,spin,angle}){
  </group></group></>
 }
 function Studio(){
+ const root=useRef(null), motionPolicy=useMotion(), reduced=!motionPolicy.active
+
  const [model,set]=useState(null),[spin,play]=useState(!reduced),[angle,turn]=useState(0),[note,status]=useState('Modelo autoral • nó toroidal')
  const [gpu,available]=useState(!!document.createElement('canvas').getContext('webgl2'))
- useLayoutEffect(()=>{
-  if(reduced)return
-  const scroll=new Lenis({autoRaf:true})
-  scroll.on('scroll',ScrollTrigger.update)
-  const scene=gsap.fromTo('.story',{opacity:.2,y:42},{opacity:1,y:0,scrollTrigger:{trigger:'.story',scrub:true,start:'top bottom',end:'top 62%'}})
-  return ()=>{scroll.destroy();scene.scrollTrigger?.kill();scene.kill()}
- },[])
+ useScroll(motionPolicy,root,story)
+ React.useEffect(()=>{if(reduced)play(false)},[reduced])
  React.useEffect(()=>()=>{model?.traverse(o=>{o.geometry?.dispose();for(const m of [o.material].flat().filter(Boolean)){Object.values(m).forEach(t=>t?.isTexture&&t.dispose());m.dispose()}})},[model])
  async function load(e){
   const f=e.target.files[0];if(!f)return
@@ -67,7 +63,7 @@ function Studio(){
    set(wrapper);status(f.name)
   }catch{status('Use GLB ou glTF com recursos incorporados e sem compressão externa.')}
  }
- return <main>
+ return <main ref={root}>
  <header>CD / LAB 05 <a href="#sobre">Sobre a cena ↓</a></header>
  <div className="stage">
  <motion.h1 initial={reduced?false:{opacity:0,y:12}} animate={{opacity:1,y:0}}>Maré de luz</motion.h1>

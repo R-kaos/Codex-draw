@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas • Codex-draw 05</title>
+<title>Atlas • Codex-draw 06</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1720px;background:#16191a;color:#f5f3ea;font:16px/1.5 system-ui;padding:clamp(12px,2.8vw,48px)}
 header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
@@ -24,7 +24,7 @@ details{margin:12px 0}textarea{width:100%;height:40vh;font:14px monospace}
 #status{font-size:14px}p{max-width:62ch}
 @media(max-width:740px){main{display:block}header{padding-bottom:10px;font-size:18px}h1{display:none}nav{margin:12px 0}nav button{padding:7px 9px;font-size:14px}#options,#name{display:none}#select{display:block}aside{display:grid;grid-template-columns:1fr 1.15fr;gap:6px}aside>*{min-width:0}aside input,select{padding:8px;margin-bottom:6px}iframe{height:62dvh}.row{margin-bottom:6px}.row button{min-width:44px}footer{margin-top:4px}}
 </style>
-<header><span><b>✳</b> Codex-draw</span><small>ATLAS / 05</small></header>
+<header><span><b>✳</b> Codex-draw</span><small>ATLAS / 06</small></header>
 <h1>Oficina de interfaces</h1>
 <nav aria-label="Bibliotecas"></nav>
 <main><aside><input type="search" placeholder="Pesquisar" aria-label="Pesquisar na seção"><select id="select" aria-label="Escolher exemplo"></select><div id="options"></div></aside>
@@ -42,6 +42,10 @@ details{margin:12px 0}textarea{width:100%;height:40vh;font:14px monospace}
 const areas=['Sites','Apps web','Ferramentas','Controles','Ícones','Movimento','3D','Sistemas']
 const terms=projects.map(p=>p.title)
 const labels=[terms,pairs.map(p=>p.title),terms,controls.map(x=>x[0]),icons.map(x=>x[0]),movesets.map(x=>x[0]),Object.keys(campos),pairs.map(p=>p.brand)]
+if(library.motionApp){
+ areas.push('Estudos')
+ labels.push(['Lume, Pulso e Órbita'])
+}
 const $=x=>document.querySelector(x)
 let area=0,rows=[],pos=0,main='',extra='',ext='',suffix='',file=''
 function btn(text,fn){let b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
@@ -81,6 +85,10 @@ function show(n){
  if(area===5){main=gesture(i);ext='css';preview=sheet(title,basics+'body{display:grid;place-items:center;height:95vh;background:#131e2d;color:#ffd5a1}div{font:60px Georgia}'+main,'<div class="cd'+serial(i)+'">'+title+'</div><button>Repetir</button>',"document.querySelector('button').onclick=()=>document.querySelector('div').getAnimations().forEach(x=>{x.cancel();x.play()})")}
  if(area===6){main=effect(i);extra=shader(title,Object.keys(finishes)[i%5]);suffix='frag'}
  if(area===7){main=handbook(i);extra=system(i).css;suffix='css'}
+ if(area===8){
+  main=library.motionApp
+  $('#status').textContent='Use Projetos para trocar de experiência. Baixe o HTML para abrir em tela cheia.'
+ }
  file='cd-'+normal(areas[area]).replaceAll(' ','-')+'-'+serial(i)
  $('iframe').title=title;$('iframe').srcdoc=preview||main
  $('textarea').value=main;$('#download').textContent='Baixar '+ext.toUpperCase()

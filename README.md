@@ -1,6 +1,19 @@
-# Codex-draw · RKAOS Design Engine 0.5.0
+# Codex-draw · RKAOS Design Engine 0.6.0
 
 Um guia de projeto para agentes que recebem pedidos curtos em português. O agente usa o contexto do produto para escolher uma direção, implementar a interação principal e conferir o resultado. A biblioteca funciona localmente. O planejador usa regras de texto e não treina um modelo.
+
+## Movimento 06 · três estudos interativos
+
+[Instruções, usos e testes](design/atlas/cena/movimento/README.md) · [Política de movimento](design/atlas/cena/src/motion.js) · [Planejador](design/planejar.py)
+
+Na Lume, navegue pelas gravuras e baixe uma imagem. No Pulso, grave uma sequência de notas. Na Órbita, compare três mundos. O menu Projetos permite alternar entre as experiências. O planejador sugere recursos conforme o objetivo do pedido e mantém o movimento opcional em interfaces de uso frequente.
+
+    cd design/atlas/cena
+    npm ci
+    npm run movimento
+    python ../gerar.py
+
+Abra movimento/dist/Movimento.html ou use Estudos na galeria Atlas gerada. O primeiro build obtém as dependências da web. A aplicação pronta abre offline e não exige MCP.
 
 ## Atlas 05 · galeria portátil
 

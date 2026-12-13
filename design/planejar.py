@@ -50,8 +50,6 @@ def tecnologia(texto):
         pilha.append("Three.js e GLTFLoader para web ou renderizador da plataforma, sempre com alternativa estática")
     if tem("offline","sem internet","sem rede"):
         pilha.append("Recursos locais e armazenamento testado sem rede")
-    if tem("rolagem","scroll") and not tem("sem animacao","sem animacoes"):
-        pilha.append("ScrollTrigger apenas se houver sincronização de cena")
     return pilha
 
 
@@ -61,6 +59,60 @@ def aprendizados(texto):
         return []
     dados = json.loads(path.read_text(encoding="utf8"))
     return [item for item in dados if normalizar(item["termo"]) in texto][-5:]
+
+
+
+def movimento(original, texto, perfil, nativo):
+    """Recomendações de arte. Restrições explícitas vêm antes do estilo."""
+    def tem(*termos):
+        return any(f" {termo} " in texto for termo in termos)
+
+    def bloqueia(exp):
+        return bool(re.search(r" (?:sem|evite|evitar|exceto|nao(?: quero| use| inclua| usar)?) "
+                              r"(?:(?:a|o|os|as|qualquer|nenhum|nenhuma|usar|usar o) )?(?:" + exp + r") ", original))
+
+    def simples(motivo):
+        return dict(modo="essencial", motivo=motivo, recursos=[], referencia=None,
+                    aceite="Concluir a tarefa por toque e teclado sem depender do movimento.")
+
+    if bloqueia(r"animacoes|animacao|movimentos?|efeitos?|javascript|js") or tem("movimento reduzido", "estatico", "estatica"):
+        return simples("Exibir o estado final com texto, foco e controles visíveis.")
+    if nativo or tem("react native", "flutter"):
+        return simples("Usar os controles e a preferência de movimento da plataforma.")
+    if perfil in {"dados", "chat", "financas", "agenda", "escola", "listas"} or tem("checkout", "login", "formulario"):
+        return simples("Manter leitura e entrada de dados estáveis. Reservar transições para feedback.")
+
+    if tem("espaco", "astronomia", "planetas", "planeta", "particulas", "estrelas", "cosmos"):
+        model, benefit, bits = "Orbita", "Comparar mundos com o contexto do céu preservado.", ["Particles", "BlurText"]
+    elif perfil == "portfolio" or tem("galeria", "gravura", "galeria 3d", "acervo", "obras"):
+        model, benefit, bits = "Lume", "Passar de uma obra à próxima sem perder a posição no acervo.", ["BlurText", "Magnet"]
+    elif perfil == "produto" or tem("musica", "instrumento", "sintetizador", "audio"):
+        model, benefit, bits = "Pulso", "Demonstrar o produto com controles reais na primeira tela.", ["Magnet"]
+    elif perfil in {"evento", "editorial"} or tem("scroll", "rolagem", "animacoes", "react bits", "gsap", "lenis"):
+        model, benefit, bits = "Lume", "Introduzir a seção e manter a leitura livre.", ["BlurText"]
+    else:
+        return simples("Nenhum ganho claro de navegação ou compreensão com efeitos adicionais.")
+
+    lite = bloqueia("bibliotecas?|dependencias?|frameworks?") or tem("html puro", "css puro", "leve", "economia de dados")
+    effects = []
+    if not lite:
+        if not bloqueia("gsap|scrolltrigger|rolagem|scroll"):
+            effects.append("GSAP + ScrollTrigger")
+            if not bloqueia("lenis|rolagem suave|smooth scroll") and not tem("celular", "touch", "mobile"):
+                effects.append("Lenis")
+        if not bloqueia("react|react bits|reactbits") and not tem("vue", "angular", "svelte"):
+            for name in bits:
+                if name == "Particles" and bloqueia("webgl|particulas|3d"):
+                    continue
+                if name == "Magnet" and tem("celular", "touch", "mobile"):
+                    continue
+                if not bloqueia(name.lower()):
+                    effects.append("React Bits / " + name)
+    return dict(modo="adaptativo" if effects else "leve", motivo=benefit, recursos=effects,
+                abrir="atlas/cena/movimento/dist/Movimento.html#" + model.lower(),
+                referencia="atlas/cena/movimento/" + model + ".jsx",
+                integracao="Aplicar somente efeitos compatíveis. React Bits requer React. Priorizar a pilha existente.",
+                aceite="Manter rolagem nativa no toque. Testar pausa, movimento reduzido, teclado e falta de GPU.")
 
 
 def planejar(pedido):
@@ -88,6 +140,7 @@ def planejar(pedido):
     fundo, tinta, acao, direcao = ESTILOS[estilo]
     return {
         "perfil": foco["id"],
+        "movimento": movimento(original, texto, foco["id"], app and not web),
         "referencias_locais": referencias(texto),
         "tecnologias_sugeridas": tecnologia(texto + (" offline " if " sem internet " in original or " sem rede " in original else "")),
         "regras_confirmadas": aprendizados(texto),

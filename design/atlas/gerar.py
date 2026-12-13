@@ -21,6 +21,9 @@ for line in rows('duplas.txt'):
     pairs.append(dict(ids=[int(j)-1 for j in ids.split()],brand=brand,title=title,layout=layout,rule=rule,goal=goal))
 data=dict(projects=projects,pairs=pairs,icons=[s.split(' ',1) for s in rows('icones.txt')],movesets=[s.split('|') for s in rows('gestos.txt')],controls=[s.split('|',2) for s in rows('controles.txt')])
 assert [len(x) for x in data.values()]==[102,52,102,102,51]
+motion=base/'cena/movimento/dist/Movimento.html'
+if motion.is_file():
+    data['motionApp']=motion.read_bytes().decode('utf8')
 lib='const library='+json.dumps(data,ensure_ascii=False).replace('<',r'\u003c')+';'
 js='\n'.join(read(x) for x in ['../studio/fx.js','formas.js','fabricar.js','ambiente.js'])
 (out/'Atlas.html').write_text(read('atlas.html').replace('/*LIB*/',lib).replace('/*JS*/',js),encoding='utf8')
@@ -54,5 +57,5 @@ with zipfile.ZipFile(base/'Atlas.zip','w',zipfile.ZIP_DEFLATED) as z:
         if p.is_file():z.write(p,p.relative_to(out))
     for f in sorted((base/'nativo').glob('*')):
         z.write(f,'nativo/'+f.name)
-    for p in [base/'cena/Mare.html',base/'README.md',base/'cena/LICENCAS.txt',base/'indice.md',base/'referencias.md']:
+    for p in [motion,base/'cena/Mare.html',base/'README.md',base/'cena/LICENCAS.txt',base/'indice.md',base/'referencias.md']:
         if p.is_file():z.write(p,p.name)

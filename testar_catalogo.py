@@ -52,3 +52,21 @@ from design.planejar import tecnologia, normalizar
 assert len(tecnologia(normalizar("app Android e iOS offline")))==3
 assert not any('Three' in x for x in planejar('site sem 3D')['tecnologias_sugeridas'])
 assert planejar('painel sem chat')['perfil']=='dados'
+
+def efeitos(pedido):
+    return planejar(pedido)['movimento']['recursos']
+
+assert 'React Bits / BlurText' in efeitos('portfólio de fotografia')
+assert 'React Bits / Particles' in efeitos('site de astronomia')
+assert not efeitos('app android de fotografia')
+assert not efeitos('site com formulário e rolagem')
+assert not efeitos('landing page sem animações')
+assert not efeitos('galeria sem dependências')
+assert not efeitos('dashboard premium com scroll')
+assert 'Lenis' not in efeitos('site de produto para celular')
+assert 'React Bits / Particles' not in efeitos('site sobre o espaço sem WebGL')
+assert not efeitos('portfólio sem react e sem gsap')
+assert not any('React' in item for item in efeitos('site de produto sem React Bits'))
+assert not any('Lenis' in item for item in efeitos('site de produto sem rolagem suave'))
+assert (Path('design') / planejar('sintetizador')['movimento']['referencia']).is_file()
+print('OK • escolhas de movimento')
