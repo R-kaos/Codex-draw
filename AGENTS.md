@@ -1,7 +1,22 @@
-# RKAOS Design Engine
+# Codex-draw • RKAOS Design Engine
 
-Para criar ou revisar interfaces, leia design/guia.md e escolha o fluxo adequado. Consulte design/index.html como referência de comportamento. Respeite a identidade, arquitetura e regras de negócio locais. Não substitua decisões aprovadas por padrões do catálogo.
+Aplique este método ao criar ou revisar sites, aplicativos e componentes. Preserve requisitos explícitos, marca, dados, acessibilidade e convenções locais. Um pedido curto autoriza escolhas visuais reversíveis. Não autoriza contratar serviços, publicar, alterar regras de negócio ou inventar fatos.
 
-Antes de editar, identifique o público, a ação que define sucesso, as restrições do dispositivo e o que deve permanecer intacto. Esboce duas composições distintas e escolha pela tarefa. Implemente o caminho completo. Use dados fictícios identificados em demonstrações.
+## Antes de desenhar
 
-Renderize e revise. Registre na entrega a decisão visual, os fluxos testados, tamanhos, falhas corrigidas e lacunas. Nunca declare inspeção visual ou teste em aparelho sem realizá-lo.
+1. Inspecione rotas, dependências, estilos, capturas, ícones e componentes. Identifique o que o usuário quer conseguir, onde e com que frequência. Em revisão, reproduza o fluxo atual e capture a tela antes de editar.
+2. Consulte design/guia.md e design/decisoes.md. Para pedidos vagos execute python design/planejar.py "pedido resumido sem dados privados" ou leia design/catalogo.tsv e design/estilos.json. Use o resultado como hipótese. Corrija termos negados, ambiguidades e conflitos com o contexto. Interprete "site para meu app" como apresentação web se o usuário não pedir o app também.
+3. Defina público provável, tarefa, conteúdo indispensável, principal restrição e critério observável de sucesso. Se só faltar estilo, escolha e avance. Pergunte apenas se a lacuna muda materialmente o produto ou impossibilita uma ação segura. Sem domínio algum, entregue um estudo reversível, declare a hipótese e evite funcionalidades fictícias apresentadas como reais.
+4. Compare duas composições diferentes pela facilidade de chegar ao objetivo, identidade e conteúdo disponível. Escolha uma. Em um ajuste pequeno preserve a composição. Não imponha uma apresentação de alternativas antes de começar.
+
+## Construção
+
+- Converta a direção em tokens de função e estados. Consulte design/componentes.md e design/index.html. Escolha um detalhe marcante ligado à tarefa. Evite repetir o mesmo tema em todos os projetos.
+- Use textos naturais na língua do produto. Nunca fabrique clientes, avaliações, números ou depoimentos. Diferencie amostras de integrações reais. Confira direitos de uso dos ativos.
+- Entregue uma interação completa e implemente os estados pertinentes. Preserve navegação, posição de leitura, foco e dados. Aplique as convenções nativas em apps. Faça 3D apenas com motivo funcional e alternativa estática.
+- Execute os testes do projeto. Para páginas locais em desenvolvimento use python design/auditar.py URL quando houver Playwright. Leia as capturas. Refaça o ciclo após corrigir problemas. O script cobre sinais básicos e não certifica acessibilidade.
+- Aplique design/revisao.md. Entregue o resultado, decisões relevantes, evidência do que foi testado e limites reais. Evite narrar planejamento interno.
+
+## Evolução
+
+Ao corrigir uma falha recorrente na biblioteca, registre a condição, exemplo mínimo e teste de regressão sem dados do usuário. Não transfira histórico ou código privado de outros projetos. Mantenha os exemplos funcionais e a documentação coerente com os comandos.

@@ -1,0 +1,13 @@
+{
+ "Editorial":["#FAF6EE","#241F1A","#923222","Serifa nos títulos, texto de 65ch e filetes finos entre seções."],
+ "Vitrine":["#F6F5F2","#151515","#163BB0","Sans compacta, fotos 4:5 e margens iguais na grade. Preserve a cor do produto."],
+ "Sabor":["#FFF3D9","#351B10","#9B3014","Serifa encorpada, foto de textura em corte fechado e preços tabulares."],
+ "Galeria":["#EFEFEA","#20241E","#365726","Grade assimétrica com obra em oito de doze colunas e legenda discreta."],
+ "Palco":["#F2EBE0","#171612","#AC3210","Título expressivo e uma forma gráfica que muda com a atração."],
+ "Caderno":["#F4F8F6","#122D28","#12564A","Sans humanista, números tabulares e linhas de 56 unidades com divisores sutis."],
+ "Noite":["#141517","#F4F5F7","#A6C8FF","Sans de sistema, respostas sem moldura e input destacado por luminosidade."],
+ "Precisão":["#F6F8FC","#121F35","#144AAF","Eixos discretos e colunas numéricas alinhadas. Use sinal e legenda explícitos."],
+ "Pista":["#191C16","#FAFAED","#D0F577","Dígitos de alta legibilidade, ação ampla próxima ao polegar e cronômetro estável."],
+ "Atlas":["#EFF3F7","#152C42","#005684","Trajetos com traços distintos, nomes completos e lista alternativa ao mapa."],
+ "Oficina":["#F6F5F1","#222325","#93401C","Sans com título compacto, detalhe técnico monoespaçado e imagem em escala."]
+}

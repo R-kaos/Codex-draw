@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oficina de fluxos • Codex-draw</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#ebeee8;color:#142d29;font:17px/1.5 system-ui}
+main{max-width:1024px;margin:auto;padding:clamp(16px,5vw,60px)}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+small,header{font:600 13px monospace;letter-spacing:.04em}
+article{max-width:620px;margin:7vh auto;background:#fffef9;padding:clamp(20px,6vw,56px);border-top:6px solid}
+h1{font:normal clamp(36px,6vw,64px)/1.05 Georgia;letter-spacing:-.05em;margin:24px 0}
+button,input{color:inherit;font:inherit;min-height:48px;padding:10px 16px;background:transparent;border:1px solid;border-radius:6px;max-width:100%}
+button{cursor:pointer}
+button.primary{background:#13493e;color:white;border-color:transparent}
+:focus-visible{outline:3px solid #1865d0;outline-offset:3px}
+progress{width:100%;accent-color:#13493e;height:12px}
+output{display:block;margin:20px 0;overflow-wrap:anywhere}
+label{display:block;margin:16px 0 6px}
+input{width:100%}
+body.chat{background:#15171d;color:#edf0fa;color-scheme:dark}
+.chat article{background:#21242c;border-color:#a6c8ff}
+.chat .primary{background:#a6c8ff;color:#141517}
+#erro{color:#ffb9a6}
+</style>
+<main>
+<header>CODEX-DRAW / 02<button id="modo">Abrir conversa</button></header>
+<article id="estudo">
+<small>FÍSICA · REVISÃO DO DIA</small>
+<h1>Eletricidade</h1>
+<progress aria-label="Etapas concluídas" max="3" value="0"></progress>
+<output id="etapa"></output>
+<footer><button id="voltar">Desfazer</button><button class="primary" id="avancar">Concluir etapa</button></footer>
+</article>
+<article hidden id="chat">
+<small>CONVERSA · MODO DE TESTE</small>
+<h1>Tire uma dúvida</h1>
+<p>O primeiro envio simula uma falha. O segundo confirma a mensagem localmente.</p>
+<form>
+<label for="texto">Sua pergunta</label>
+<input id="texto" required maxlength="300" autocomplete="off">
+<p id="erro" role="alert"></p>
+<button class="primary" id="enviar">Enviar</button>
+</form>
+<output id="recibo"></output>
+</article>
+<p id="aviso">Exemplo local. O progresso fica salvo neste navegador.</p>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const chave='codex-draw:estudo:v1';
+const etapas=['Identificar tensão e corrente','Aplicar a lei de Ohm','Conferir unidades','Revisão concluída'];
+let i=0;
+function aviso(){el('aviso').textContent='Armazenamento indisponível. O progresso dura apenas nesta sessão.'}
+try {const n=Number(localStorage.getItem(chave));if(Number.isInteger(n)&&n>=0&&n<=3)i=n}catch{aviso()}
+function mostrar(){
+ el('etapa').textContent=i+' de 3 concluídas · '+etapas[i];
+ document.querySelector('progress').value=i;
+ el('voltar').disabled=i===0;
+ el('avancar').disabled=i===3;
+}
+function mudar(passo){
+ i=Math.min(3,Math.max(0,i+passo));
+ try{localStorage.setItem(chave,String(i))}catch{aviso()}
+ mostrar();
+}
+mostrar();
+el('avancar').onclick=()=>mudar(1);
+el('voltar').onclick=()=>mudar(-1);
+el('modo').onclick=()=>{
+ const chat=document.body.classList.toggle('chat');
+ el('estudo').hidden=chat;
+ el('chat').hidden=!chat;
+ el('aviso').hidden=chat;
+ el('modo').textContent=chat?'Abrir revisão':'Abrir conversa';
+};
+let falha=true;
+document.querySelector('form').onsubmit=event=>{
+ event.preventDefault();
+ const campo=el('texto');
+ if(!campo.value.trim()){el('erro').textContent='Digite uma pergunta.';campo.focus();return}
+ if(falha){
+  el('erro').textContent='Sem conexão. Sua pergunta continua no campo.';
+  el('enviar').textContent='Tentar novamente';
+ }else{
+  el('recibo').textContent='Envio simulado · '+campo.value;
+  campo.value='';
+  el('erro').textContent='';
+  el('enviar').textContent='Enviar';
+  campo.focus();
+ }
+ falha=!falha;
+};
+</script></html>

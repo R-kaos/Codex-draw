@@ -1,0 +1,19 @@
+id	termos	objetivo	composicao	estilo	teste
+agenda	barbearia|salao|agendamento|barbeiro|clinica|consultorio|reservar|agendar	Marcar um horário	Serviço e duração, dias disponíveis, horários e resumo fixo com edição	Editorial	Simule horário ocupado ao confirmar e preserve serviço e dia
+loja	loja|venda|ecommerce|e commerce|compras|tenis|roupas	Escolher uma variação e comprar	Foto com proporção constante, preço, tamanho, estoque e sacola editável	Vitrine	Esgote o tamanho escolhido e mantenha a sacola
+comida	restaurante|cardapio|delivery|pizza|hamburguer|cafeteria|padaria	Montar um pedido	Categorias ancoradas, pratos com preço alinhado, opcionais e subtotal	Sabor	Remova o último item e confira subtotal e estado vazio
+portfolio	portfolio|fotografo|fotografia|arquiteto|designer|artista	Examinar um trabalho e entrar em contato	Obra em escala, índice numerado, ficha técnica e próximo projeto	Galeria	Volte da obra e recupere a posição no índice
+evento	evento|festival|show|ingresso|congresso	Planejar uma visita	Data e local, programação por horário, mapa e ingresso	Palco	Mude o dia por teclado e confira a data do ingresso
+escola	escola|escolar|boletim|notas escolares|aluno|professor|frequencia	Conferir resultados e sua origem	Período, linhas de disciplinas, total e memória de cálculo expandidos	Caderno	Diferencie zero de nota ausente e preserve o período após voltar
+estudo	estudo|estudar|estudos|curso|aulas|flashcards|tarefas|tarefas escolares	Retomar a próxima atividade	Fila do dia, tempo estimado, sessão focada e conclusão reversível	Caderno	Interrompa a sessão e recupere o progresso
+chat	chat|mensagens|assistente|inteligencia artificial|ia|dot pocket|chatbot	Enviar uma pergunta e acompanhar a resposta	Conversa contínua, histórico secundário e campo com anexo e envio	Noite	Simule perda de conexão e reenvio sem duplicação
+dados	dashboard|painel|relatorio|indicadores|analytics|gestao|admin	Investigar uma variação	Métrica com unidade e período, série temporal, filtros e registros rastreáveis	Precisão	Compare períodos vazios e confira os totais filtrados
+financas	financas|financeiro|gastos|banco|despesas|carteira|orcamento	Conferir lançamentos	Saldo ocultável, período, extrato agrupado e detalhe com sinal e moeda	Precisão	Teste centavos, estorno, ocultação e saldo negativo
+treino	academia|treino|fitness|corrida|exercicio	Registrar uma série	Exercício atual, carga anterior, ação grande de conclusão e descanso	Pista	Recupere o temporizador após voltar do segundo plano
+mapa	mapa|viagem|turismo|rota|transporte|onibus|entregas	Escolher um trajeto	Origem e destino editáveis, alternativas em lista e mapa complementar	Atlas	Negue localização e conclua pela entrada manual
+editorial	blog|noticias|revista|jornal|artigos|leitura	Ler e reencontrar uma publicação	Manchete, autoria e data, coluna de leitura e índice ancorado	Editorial	Aumente o texto e teste âncoras sob cabeçalho fixo
+imoveis	imoveis|imobiliaria|aluguel|apartamento	Comparar imóveis	Filtros de preço e região, fotos proporcionais e comparação de custo mensal	Galeria	Confira se filtros sobrevivem ao retorno da galeria
+produto	produto|lancamento|landing page|saas|3d|software|dispositivo	Entender o produto e experimentá-lo	Demonstração dominante, uma ação, detalhes sob demanda e compatibilidade	Oficina	Desligue animações e conclua a tarefa sem WebGL
+servicos	empresa|servicos|institucional|agencia|oficina|eletricista|advogado|consultoria	Solicitar uma proposta	Problema atendido, evidência verificável, escopo e contato contextual	Oficina	Teste envio inválido e recuperação dos dados digitados
+listas	lista|anotacoes|lembretes|habitos|produtividade|organizador	Registrar e reencontrar um item	Entrada direta, itens por data, busca e desfazer	Caderno	Desfaça uma remoção com filtro ativo
+neutro		Compreender a proposta e realizar uma ação	Destaque de conteúdo, ação explícita e detalhe editável	Oficina	Teste o caminho principal com texto longo e dados ausentes

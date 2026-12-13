@@ -1,0 +1,45 @@
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from design.planejar import planejar, CATALOGO, ESTILOS
+
+casos = {
+    'site de barbearia':'agenda','uma loja de tênis':'loja','cardápio':'comida',
+    'portfólio fotográfico':'portfolio','página de festival':'evento',
+    'app escolar':'escola','me faz um app de estudos':'estudo','chat com IA':'chat',
+    'melhora o painel':'dados','controlar gastos':'financas','app de treino':'treino',
+    'rotas de ônibus':'mapa','revista digital':'editorial','imobiliária':'imoveis',
+    'landing page 3D':'produto','site de eletricista':'servicos','app':'listas',
+    'deixa bonito':'neutro','tarefas escolares':'estudo','site de fotografia':'portfolio'
+}
+casos['site para o meu app de estudos']='produto'
+for pedido, perfil in casos.items():
+    assert planejar(pedido)['perfil']==perfil, pedido
+assert set(casos.values())=={p['id'] for p in CATALOGO}
+assert planejar('app escolar e chat')['outras_hipoteses']
+assert planejar('site e aplicativo')['plataforma']=='site e aplicativo'
+
+
+def luz(cor):
+    rgb = [int(cor[i:i+2],16)/255 for i in (1,3,5)]
+    return sum(k*(x/12.92 if x<=0.04045 else ((x+0.055)/1.055)**2.4)
+               for k,x in zip((0.2126,0.7152,0.0722),rgb))
+
+
+for nome,(bg,fg,action,_) in ESTILOS.items():
+    for cor in (fg,action):
+        a,b=sorted([luz(bg),luz(cor)])
+        assert (b+0.05)/(a+0.05)>=4.5, nome
+
+with tempfile.TemporaryDirectory() as d:
+    doc = Path(d)/'AGENTS.md'
+    doc.write_text('Regra anterior',encoding='utf8')
+    cmd = [sys.executable,str(Path(__file__).with_name('instalar.py')),d]
+    subprocess.run(cmd,check=True)
+    data = doc.read_text(encoding='utf8')
+    assert data.startswith('Regra anterior') and 'rkaos-design/planejar.py' in data
+    subprocess.run([sys.executable,'rkaos-design/planejar.py','app'],cwd=d,check=True,capture_output=True)
+    assert subprocess.run(cmd,capture_output=True).returncode!=0
+    assert data==doc.read_text(encoding='utf8')
+print(f'OK • {len(casos)} pedidos, {len(ESTILOS)} paletas, instalação e repetição')
