@@ -70,3 +70,18 @@ assert not any('React' in item for item in efeitos('site de produto sem React Bi
 assert not any('Lenis' in item for item in efeitos('site de produto sem rolagem suave'))
 assert (Path('design') / planejar('sintetizador')['movimento']['referencia']).is_file()
 print('OK • escolhas de movimento')
+
+from design.edicao.conectar import routes
+for r in routes():
+    for isapp in [False, True]:
+        query=('app de ' if isapp else 'site de ')+r['terms'][0]
+        result=planejar(query)['analogias']
+        assert any(x['adaptar']==r['guide'] for x in result),query
+        assert all(1<=n<=102 for n in r['sites']) and 1<=r['app']<=52
+    if r['scene']:
+        assert planejar(query.replace('app','site'))['movimento']['abrir'].endswith('#'+r['scene'])
+assert not efeitos('site de marcenaria sem 3D')
+assert not efeitos('app Android de arquitetura')
+assert not efeitos('site de observatório sem animações')
+assert not planejar('quero um site')['analogias']
+print('OK • analogias e cenas')

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matéria · Caderno de comparação</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1120px;padding:0 clamp(17px,5vw,68px) 64px;background:#f8f6f0;color:#202722;font:16px/1.52 system-ui,sans-serif}
+header,.switches,nav,footer{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid #a3a9a3;padding:17px 0;font-weight:680}
+small,figcaption{font:12px/1.6 monospace;text-transform:uppercase;letter-spacing:.04em}
+h1,h2{font:400 clamp(46px,7.4vw,86px)/1 Georgia,serif;letter-spacing:-.06em;margin:32px 0 16px}
+h2{font-size:clamp(36px,5vw,56px)}
+p{max-width:66ch}
+nav{margin:28px 0 0;justify-content:start;border-block:1px solid #a3a9a3}
+button,a{font:inherit;cursor:pointer;color:inherit;min-height:46px;display:inline-flex;align-items:center}
+button{background:none;padding:0 14px;border:0;letter-spacing:-.02em}
+button[aria-pressed=true]{background:#1d382f;color:#fff}
+a{color:#893512;font-weight:650;text-underline-offset:5px}
+section{display:grid;grid-template-columns:1fr 1.75fr;align-items:start;gap:4%;padding:26px 0}
+section h2{margin-top:0}
+figure{margin:0}
+img{width:100%;height:auto;display:block;cursor:zoom-in}
+#frames{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+#frames.wide{grid-template-columns:1fr}
+figcaption{padding:8px 0}
+footer{border-top:1px solid #a3a9a3;padding-top:14px}
+footer p{font-size:14px}
+dialog{border:none;padding:0;background:transparent;max-width:98vw;max-height:98dvh;overflow:auto}
+dialog button{position:fixed;top:10px;right:10px;color:white;background:#1d382f;border-radius:28px}
+dialog img{cursor:zoom-out;width:auto;max-width:100vw;max-height:94dvh;object-fit:contain}
+dialog::backdrop{background:#111e}
+figure button{padding:0;display:block;width:100%}
+:focus-visible{outline:3px solid #a23e11;outline-offset:4px}
+@media(max-width:780px){section{display:flex;flex-direction:column;gap:20px}#frames{width:100%;order:-1}button{padding:0 10px}nav{justify-content:space-between;font-size:15px}dialog img{max-height:none;max-width:none;width:min(1440px,220vw)}dialog.mobile img{width:100vw}}
+</style>
+<header>Codex-draw <small>Estudo visual / 07</small></header>
+<h1>Matéria em uso</h1>
+<p>Veja o Codex-draw antes e depois de cada gesto. Toque para ampliar. Os links abrem as referências do Profitize Build.</p>
+<div class="switches"><small>Capturas do Chromium</small><div id="sizes"><button>390 px</button><button>1440 px</button></div></div>
+<nav aria-label="Estudos"><button>01 Ninho</button><button>02 Pátio</button><button>03 Umbra</button></nav>
+<section>
+<div aria-live="polite"><h2></h2><p id="task"></p><p id="note"></p><a target="_blank" rel="noopener"></a></div>
+<div id="frames"><figure><button><img alt=""></button><figcaption>Abertura</figcaption></figure><figure><button><img alt=""></button><figcaption id="result"></figcaption></figure></div>
+</section>
+<footer><p><b>O que a comparação permite concluir</b><br>Os três fluxos foram executados em navegador com simulação de toque e mouse. A referência externa foi consultada por sua descrição e prévia pública. Sem teste pareado dos dois produtos, avaliação cega ou medição em aparelho físico, a equivalência estética geral permanece em aberto.</p></footer>
+<dialog><img alt=""><button>Fechar</button></dialog>
+<script>
+const shots=/*SHOTS*/
+const studies=[
+ ['Ninho','movel','amostra','Ébano, linho e 86 cm','Gire a poltrona e combine três madeiras, quatro tecidos e três larguras. As 36 seleções foram verificadas em cada largura desta página.','A peça permanece em vista e se ajusta ao rolar até os controles. A trajetória e a modelagem são próprias.','Dowel'],
+ ['Pátio 08','casa','planta','Planta em traço','Ao rolar, a câmera sobe e o teto se afasta. Croqui traça as arestas do modelo. O ajuste manual da vista interrompe a mudança automática.','O céu em arco enquadra a fachada. A troca para o desenho depende de um botão. A luz é ilustrativa.','Nook'],
+ ['Umbra','ceu','pintura','Depois de soltar','Arraste pelo céu e solte. A máscara permanece sobre a paisagem. Mova o controle de iluminação para limpar os traços e deslocar a sombra do eclipse.','A experiência começa à noite. O céu muda dentro de um círculo. A simulação é artística.','Luneta']
+]
+let current=0,width=390
+const q=x=>document.querySelector(x),all=x=>Array.from(document.querySelectorAll(x)),modal=q('dialog')
+function show(){
+ const [name,a,b,desc,task,note,ref]=studies[current]
+ q('h2').textContent=name
+ q('#task').textContent=task
+ q('#note').textContent=note
+ q('#result').textContent=desc
+ q('a').href='https://profitize.com.br/build/landing-pages/'+ref.toLowerCase()
+ q('a').textContent='Ver referência · '+ref
+ q('#frames').classList.toggle('wide',width===1440)
+ all('nav button').forEach((el,k)=>el.setAttribute('aria-pressed',current===k))
+ all('#sizes button').forEach((el,k)=>el.setAttribute('aria-pressed',width===[390,1440][k]))
+ all('figure img').forEach((el,k)=>{
+  el.src=shots[(k?b:a)+width]
+  el.alt=name+' · '+(k?desc:'Abertura')+' · '+width+' px'
+ })
+}
+all('nav button').forEach((el,k)=>el.onclick=()=>{current=k;show()})
+all('#sizes button').forEach((el,k)=>el.onclick=()=>{width=[390,1440][k];show()})
+all('figure button').forEach(el=>el.onclick=()=>{
+ const img=el.firstElementChild
+ q('dialog img').src=img.src
+ q('dialog img').alt=img.alt
+ modal.classList.toggle('mobile',width===390)
+ modal.showModal()
+ modal.scrollTo(0,0)
+})
+modal.onclick=()=>modal.close()
+show()
+</script>
+</html>

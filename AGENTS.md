@@ -44,3 +44,9 @@ Para um HTML local confiável use design/atlas/revisar.py. Compare as capturas d
 Leia o campo movimento do planejador. Se houver referência, consulte design/atlas/cena/movimento/README.md e abra o exemplo indicado. Para portfólios, preserve o índice de obras. Para produtos, priorize o controle real. Em narrativas visuais, preserve a informação mesmo com o fundo desligado. Adapte a composição e o conteúdo ao pedido. Não leve a marca ou o menu de projetos da demonstração para o destino.
 
 Considere as bibliotecas apenas quando houver ganho para a tarefa e compatibilidade com a pilha. Não adicione React a uma página estática só por um título. Mantenha toque e teclado nativos, ofereça pausa para movimento contínuo e verifique a tela com movimento reduzido. Para novos estudos, meça a primeira exibição, valide a ação em 320 e 390 px e confira a legibilidade durante a transição. Não copie os componentes baixados de React Bits para o Git ou pacotes de componentes.
+
+## Edição 0.7
+
+Leia design/edicao/README.md e o campo analogias do planejador. Compare a ação da referência à tarefa real. Uma analogia de fila pode ajudar no agendamento, mas o projeto final precisa de serviços, horários e confirmação compatíveis com o negócio. Em pedidos de aplicativo, trate as composições web como referência de fluxo e implemente as convenções da plataforma de destino.
+
+Escolha uma composição pela ordem de leitura e refaça a hierarquia quando mudar a tarefa. Use design/edicao/direcao.txt e design/edicao/desenhos.cjs para estudar como imagem, texto e ação se apoiam. Os exemplos de design/atlas/cena/materia mostram configuração de produto, leitura espacial e revelação de camadas. Verifique a navegação tanto na prévia quanto no arquivo baixado. Revise palavras partidas, gesto de volta, conteúdo sob elementos fixos e alternativa sem GPU. Explique quais resultados foram observados e quais ainda dependem de uma comparação externa.

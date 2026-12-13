@@ -1,6 +1,14 @@
 function workspace(settings){
  const {pages,app,key}=settings
  const q=s=>document.querySelector(s)
+ if(parent!==window)document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]')
+  const target=a&&document.getElementById(a.hash.slice(1))
+  if(!target)return
+  e.preventDefault()
+  target.focus({preventScroll:true})
+  target.scrollIntoView()
+ })
  const tabs=q('#tabs'),group=q('#pages'),records=q('#records'),note=q('#memo'),message=q('#status')
  let entries=[],frames=[],selected=0,local=true
  const report=t=>message.textContent=t
@@ -74,7 +82,8 @@ function workspace(settings){
  q('#search').oninput=draw
  go(0);if(!local)report('Armazenamento da prévia indisponível. Os registros duram apenas nesta sessão.')
 }
-function product(i,app){
+function product(i,app){return app?workspacePage(i,true):edition(i,workspacePage(i,false))}
+function workspacePage(i,app){
  const pair=app?i:pairs.findIndex(o=>o.ids.includes(i)),o=pairs[pair],ids=app?o.ids:[i],pages=ids.map(k=>projects[k])
  const title=app?o.title:pages[0].title,brand=app?o.brand:pages[0].name
  const surface=pages[0].html.match(/:root\s*\{([^}]+)\}/)[1]
@@ -98,12 +107,13 @@ function product(i,app){
  @media(min-width:980px){${app?'':'#work:not([hidden]){display:grid;grid-template-columns:minmax(0,3fr) minmax(230px,1fr);gap:24px}'}}
  @media(max-width:520px){#intro{margin:14px 0}nav button{font-size:14px;padding:8px;min-width:88px}nav{gap:4px}.panel{padding:14px}}
  @media(prefers-reduced-motion:no-preference){iframe:not([hidden]),#log:not([hidden]){animation:enter .28s ease-out}}`
- return sheet(title,css,`<header><b>${brand}</b><small>${app?'ESPAÇO PESSOAL':pages[0].category}</small></header>
- <div id="intro"><h1>${title}</h1>${icon(ids[0])}</div>
+ const mast=app?`<header><b>${icon(ids[0])}${brand}</b>`:`<header><b>${brand}</b><small>${pages[0].category}</small></header>`
+ return sheet(title,css+(app?library.fonts+library.appcss:''),`${mast}
  <details><summary>Como usar</summary><p>${app?o.goal:'Experimente a ferramenta, registre suas observações e guarde o resultado. '+pages[0].step}</p>
  <p>Os registros incluem campos e resultado textual. Não restauram desenhos, mídia ou o estado de uma partida. Dados de demonstração, sem transações. O histórico fica neste navegador quando permitido.</p></details>
+ ${app?`</header><div id="intro" class="${title.split(' ').some(s=>s.length>15)?'long':''}"><h1>${title}</h1><figure aria-hidden="true">${pages[0].art}</figure></div>`:''}
  <nav id="tabs" aria-label="Áreas"></nav>
  <main><section id="work"><div id="pages"></div><aside><p id="step"></p><label>Observação<textarea id="memo" rows="3" placeholder="O que deseja lembrar?"></textarea></label><div class="actions"><button class="primary" id="save">Guardar resultado</button><button id="reset">Reiniciar</button></div></aside></section>
  <section id="log" hidden><div class="actions"><label>Pesquisar <input type="search" id="search"></label><button id="download">Exportar JSON</button></div><div id="records"></div></section><output id="status"></output></main>`,
- '('+workspace.toString()+')('+escapeDoc({pages:pages.map(({html,title,step})=>({html,title,step})),app,key:'atlas5-'+(app?'app':'site')+i})+')')
+ '('+workspace.toString()+')('+escapeDoc({pages:pages.map(({html,title,step})=>({html,title,step})),app,key:'atlas5-'+(app?'app':'site')+i})+')').replace('<body>',app?'<body data-layout="'+appLayout(i)+'">':'<body>')
 }

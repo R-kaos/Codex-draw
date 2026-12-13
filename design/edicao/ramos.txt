@@ -1,0 +1,24 @@
+marcenaria,móveis,móvel,poltrona,carpintaria,mobiliário|81 30|41|movel|Mostre uma peça em escala. Aproxime acabamentos e medidas da prévia e mantenha a opção escolhida ao pedir um orçamento.
+arquitetura,arquiteto,arquiteta,maquete,interiores|70 81|41|casa|Apresente um ambiente por vez, com escala, planta e percurso entre cômodos. Identifique o que é estudo e o que foi construído.
+observatório,eclipse,telescópio|41 80|29|ceu|Dê ao céu a maior área. Deixe as condições de observação e a programação legíveis mesmo com os efeitos desligados.
+barbearia,barbeiro,salão,cabeleireiro|33 88|19||Comece pelo corte, duração e preço. Mostre horários livres por profissional. Confirme apenas com resposta do serviço de agenda.
+cafeteria,café,padaria,confeitaria|24 19|12||Use a textura e o tom do alimento como referência. Faça a pessoa encontrar tamanhos, preços, ingredientes e retirada em poucos toques.
+restaurante,cardápio,pizzaria,hamburgueria,delivery|74 18|11||Organize por pratos e restrições, com preço próximo do nome. Mantenha o subtotal acessível ao abrir os detalhes.
+cinema,assentos,bilheteria|69 33|21||Ligue a sessão escolhida à planta de assentos. Posicione o subtotal e o número da fileira juntos. Permita retirar uma cadeira.
+escola,escolar,boletim,aluno,notas escolares|36 86|24||Destaque disciplina, período e próxima pendência. Apresente simulações separadas dos dados oficiais e valide a regra de cálculo.
+treino,academia,corrida,fitness|20 95|13||Mostre a série atual em números largos. Priorize iniciar, pausar e concluir com uma mão. Guarde o progresso ao trocar de tela.
+loja,roupas,tênis,ecommerce,moda|81 31|41||Dê escala às peças e mostre variações reais. Mantenha a seleção de tamanho ao comparar preços e voltar ao produto.
+festival,evento,ingressos,show,shows|72 84|43||Faça a grade de horários assumir o ritmo de um cartaz. Identifique os conflitos antes de reservar e exiba o resumo por dia.
+fotografia,fotógrafo,ensaio,portfólio|14 73|6||Escolha uma obra para a abertura. Preserve a proporção de cada imagem e devolva a pessoa à mesma posição após ampliar uma obra.
+viagem,turismo,passeio,roteiro|77 27|17||Organize por trecho, tempo e distância. Coloque a próxima parada antes do mapa e ofereça uma lista equivalente.
+finanças,orçamento,despesas,gastos|96 31|50||Comece pelo período e pelo valor disponível. Mostre valores em colunas alinhadas, sem depender de cor para diferenciar entradas e saídas.
+biblioteca,livros,livraria,leitura|78 99|45||Use lombadas como índice visual. Preserve a posição de leitura e ofereça busca por autor e título.
+revista,jornal,notícias,blog|71 75|42||Crie contraste entre manchete e índice. Dê às matérias uma coluna confortável com autoria, data e retorno à edição.
+música,disco,banda,álbum|76 90|44||Comece pela capa e pela faixa selecionada. Mantenha a fila disponível ao mudar de disco e só inicie áudio com ação explícita.
+eletricista,eletrotécnica,eletrônica|35 51|23||Use esquemas legíveis, unidades explícitas e exemplos identificados. Para serviços, priorize especialidades, área atendida e contato.
+tarefas,anotações,produtividade,estudos|86 91|24||Mostre o próximo compromisso antes do arquivo. Preserve rascunhos e mantenha a busca acessível mesmo com o teclado aberto.
+imobiliária,imóveis,apartamentos,aluguel|70 77|41||Apresente área, localização aproximada e preço junto das imagens. Preserve filtros ao abrir um imóvel e voltar para os resultados.
+clínica,consulta,consultório,agendar,agendamento|33 34|22||Mostre local, especialidade e disponibilidade antes de pedir dados de contato. Dê uma saída para reagendar e preserve a privacidade.
+podcast,rádio,entrevistas|85 91|48||Apresente episódio, duração e transcrição no mesmo contexto. Evite reprodução automática e deixe a posição visível.
+jardim,horta,plantas|26 32|18||Use um calendário de plantio com datas em texto. Permita comparar espécies sem perder o período selecionado.
+estoque,inventário,insumos|92 31|20||Ordene pelas necessidades de reposição. Destaque unidade e quantidade, confirme alterações e ofereça correção do último registro.

@@ -1,0 +1,99 @@
+html body{padding:0;margin:0;max-width:none;font-family:DM,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+html{scrollbar-color:var(--ink) var(--paper)}
+.cover,.cover *,.back{box-sizing:border-box}
+.cover{--pad:clamp(20px,5.6vw,110px);display:flex;flex-direction:column;justify-content:space-between;min-height:100svh;overflow:clip;color:var(--ink);padding:0 var(--pad);text-align:left;background:var(--paper)}
+.mast,.folio,.back{display:flex;justify-content:space-between;gap:16px;align-items:center}
+.mast{min-height:clamp(78px,11vh,120px);border-bottom:1px solid color-mix(in srgb,var(--ink) 24%,transparent)}
+.mast b{display:flex;gap:.35em;align-items:center;font-size:clamp(22px,2vw,39px);font-weight:660;letter-spacing:-.06em;line-height:1.1}
+.mast svg,.call svg{flex:none;width:auto}
+.cover a,.back a{display:inline-flex;align-items:center;color:inherit;text-decoration:none;min-height:48px;font:550 15px DM,system-ui,sans-serif}
+.cover a:focus-visible,.back a:focus-visible{outline:3px solid var(--tone);outline-offset:6px}
+.mast a:hover,.back a:hover{text-decoration:underline}
+.folio{min-height:68px}
+.folio i{height:1px;background:currentColor;opacity:.34;flex:1}
+.folio,.head span{font:500 12px/1.35 DM,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.hero{display:grid;grid-template-areas:"head art" "call art";grid-template-columns:1fr 1fr;column-gap:5%;row-gap:24px;align-content:center;padding-block:3vw}
+.hero>*{min-width:0}
+.head{grid-area:head;align-self:end}
+.head span{display:inline-block;margin:0 0 24px;color:var(--tone);font-weight:700}
+.cover h1{margin:0 0 0 -.045em;font:570 clamp(52px,7.15vw,155px)/.99 DM,Arial,sans-serif;text-wrap:balance;letter-spacing:-.07em;overflow-wrap:anywhere}
+.hero figure{grid-area:art;margin:0;align-self:center;justify-self:center;width:min(100%,70svh);position:relative;isolation:isolate}
+.hero figure svg{display:block;width:100%;height:auto}
+.call{grid-area:call;align-self:start}
+.call p{margin:0 0 28px;max-width:37ch;font:400 clamp(17px,1.42vw,25px)/1.45 DM,Arial,sans-serif;letter-spacing:-.02em}
+.call a{background:var(--ink);color:var(--paper);padding:15px 24px;gap:24px;font-size:16px;font-weight:620;border-radius:100px}
+.call a:hover{background:var(--tone)}
+.livro .hero,.cartaz .hero{grid-template-areas:"art head" "art call";grid-template-columns:1fr 1fr}
+.livro .hero{border-bottom:3px double currentColor}
+.livro h1,.capa h1,.janela h1,.tela h1{font-family:Fraunces,Georgia,serif;font-weight:390;letter-spacing:-.055em;line-height:1.06}
+.livro .call a,.tela .call a,.janela .call a{background:none;color:var(--ink);padding:4px 0;border-radius:0;border-bottom:1px solid;gap:12px}
+.livro .call a:hover,.tela .call a:hover,.janela .call a:hover{color:var(--tone)}
+.livro .mast b,.janela .mast b{font-family:Fraunces,Georgia,serif;font-weight:400}
+.cartaz h1,.placa h1,.ritmo h1{font-weight:820;text-transform:uppercase;line-height:.95;font-size:clamp(46px,5.8vw,148px);letter-spacing:-.06em}
+.cartaz figure{transform:rotate(-5deg);width:min(95%,65svh)}
+.placa .mast,.ritmo .mast{border-width:3px;border-color:var(--ink)}
+.placa .call a,.planta .call a,.pauta .call a{border-radius:3px}
+.placa figure{background:color-mix(in srgb,var(--ink) 6%,transparent);padding:5%}
+.planta figure{background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1px),linear-gradient(color-mix(in srgb,var(--ink) 9%,transparent) 1px,transparent 1px);background-size:7.14% 7.14%;border:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+.planta .head span,.planta .folio,.planta .mast b{font-family:monospace}
+.planta h1{font-size:clamp(48px,6.2vw,130px)}
+.tela .hero{grid-template-areas:"head art call";grid-template-columns:1fr 1.5fr .92fr;gap:2%}
+.tela h1{font-size:clamp(38px,4.7vw,110px)}
+.tela .call{align-self:end;padding-bottom:2vw}
+.tela .head{align-self:start;padding-top:2vw}
+.ritmo h1{font-style:italic;font-variation-settings:"slnt" -8}
+.ritmo .hero{grid-template-areas:"head call" "art art";grid-template-columns:1.5fr 1fr;align-content:center}
+.ritmo .call{align-self:end}
+.ritmo figure{width:100%;height:38svh;min-height:265px;border-block:1px solid var(--ink);display:grid;place-items:center}
+.ritmo figure svg{height:100%;position:absolute}
+.pauta .hero{grid-template-areas:"head head" "call art";grid-template-columns:1fr 1fr}
+.pauta .head{border-bottom:1px solid;padding-bottom:28px}
+.pauta .call{align-self:center}
+.pauta figure{max-width:46svh}
+.janela figure{background:linear-gradient(170deg,color-mix(in srgb,var(--tone) 28%,transparent),transparent);border-radius:50% 50% 0 0;padding:8% 4% 2%;border-bottom:1px solid currentColor}
+.capa .hero{grid-template-columns: .96fr 1fr;gap:30px}
+.capa figure{transform:scale(1);z-index:0}
+.capa .head,.capa .call{z-index:1}
+.faixa figure{width:100%;max-width:none}
+#oficina{margin:auto;max-width:1440px;padding:clamp(22px,5vw,86px) clamp(16px,5vw,68px) 12vh;min-height:90svh;outline:none}
+.back h2{font:540 clamp(27px,4vw,72px)/1.1 DM,system-ui;letter-spacing:-.055em;margin:0}
+.back a{flex:none}
+#oficina iframe{background:var(--surface)}
+#oficina button,#oficina label,#oficina textarea,#oficina input,#oficina article,#oficina summary{color:var(--ink);background:var(--paper)}
+#oficina .primary,#oficina button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+#oficina :focus-visible{outline-color:var(--tone)}
+#oficina #status,#oficina #step{color:var(--ink);border-color:var(--tone)}
+#oficina textarea,#oficina input,#oficina button{border-color:color-mix(in srgb,var(--ink) 55%,var(--paper))}
+@media (max-width:840px){
+ .cover .hero{grid-template-columns:100%;grid-template-areas:"head" "art" "call";gap:16px;padding:28px 0 20px}
+ .pauta .hero,.ritmo .hero{grid-template-areas:"head" "call" "art"}
+ .cover .hero .head,.cover .hero .call{padding:0;margin:0}
+ .cover .hero h1{font-size:clamp(36px,10.6vw,76px);max-width:19ch}
+ .ritmo .hero h1,.placa .hero h1,.cartaz .hero h1{font-size:clamp(31px,9.3vw,70px)}
+ .cover .hero figure{width:min(86%,35svh);height:auto;min-height:0;transform:none;justify-self:center}
+ .ritmo figure svg{height:auto;position:static}
+ .mast a{font-size:13px;text-align:right;max-width:43%;line-height:1.2}
+ .head span{margin-bottom:13px;font-size:11px}
+ .call p{margin-bottom:18px;font-size:17px}
+ .folio{min-height:53px;font-size:10px}
+ .mast{min-height:70px}
+ .tela .call{align-self:start}
+ .mast b{overflow-wrap:anywhere}
+ .faixa .hero figure{width:min(96%,38svh)}
+}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .hero figure svg{animation:bring .75s cubic-bezier(.22,1,.36,1)}
+ .call a svg{transition:transform .25s}
+ .call a:hover svg{transform:translateY(4px)}
+ @keyframes bring{from{transform:translateY(11px) scale(.955);opacity:.42}}
+}
+@media print{.cover,.back a{display:none}}
+@media(min-width:841px){.tela .hero .call a{font-size:14px}.tela .hero .head h1{font-size:clamp(33px,4vw,98px)}.faixa figure{width:min(100%,70svh)}}
+@media(max-width:500px){
+ .mast b{font-size:clamp(18px,5.7vw,22px);overflow-wrap:normal}
+ .mast a{font-size:0;flex:none}
+ .mast a:after{content:'Abrir ↓';font-size:14px}
+ .mast svg{height:24px}
+ .mast{gap:6px}
+}

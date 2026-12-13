@@ -1,6 +1,24 @@
-# Codex-draw · RKAOS Design Engine 0.6.0
+# Codex-draw · RKAOS Design Engine 0.7.0
 
 Um guia de projeto para agentes que recebem pedidos curtos em português. O agente usa o contexto do produto para escolher uma direção, implementar a interação principal e conferir o resultado. A biblioteca funciona localmente. O planejador usa regras de texto e não treina um modelo.
+
+## Edição 07 · Atlas e Matéria
+
+[Guia e comparação visual](design/edicao/README.md) · [Pedido curto](design/edicao/ramos.txt) · [Direção de arte](design/edicao/direcao.txt) · [Componentes interativos](design/edicao/pecas.js) · [Cenas](design/atlas/cena/materia/main.js)
+
+Na galeria Atlas, toque em **Começar com um pedido**. Experimente “site de arquitetura”. Escolha o estudo Pátio 08 ou adapte uma das duas referências para a sua marca. O catálogo inclui 102 sites, 52 apps web, 52 kits de interface e 319 componentes contando ícones, ferramentas, controles, interações e cenas WebGL. São 157 prompts editáveis por marca e trecho. As coleções de versões sucessivas reaproveitam projetos. Não some os totais entre versões.
+
+Para gerar os arquivos completos, com Python 3.11+ e Node 20+, execute na raiz
+
+    cd design/atlas/cena
+    npm ci
+    npm run build
+    node notices.cjs
+    npm run movimento
+    node materia/build.cjs
+    python ../gerar.py
+
+Abra design/atlas/dist/Atlas.html. O pacote design/atlas/Atlas.zip traz também os arquivos individuais. Para incluir o caderno visual, siga a seção de reprodução do guia. Sem as dependências de cena, o comando python design/atlas/gerar.py continua gerando a coleção principal com fontes locais do sistema. Os arquivos prontos funcionam offline e sem MCP.
 
 ## Movimento 06 · três estudos interativos
 
@@ -84,22 +102,6 @@ O comando acrescenta o método ao AGENTS.md e copia o material para rkaos-design
 - [18 perfis de projeto](design/catalogo.tsv) e [11 direções visuais](design/estilos.json)
 - [Guia de web e Android](design/guia.md), [18 contratos de interação](design/componentes.md) e [revisão](design/revisao.md)
 - Abra [programação musical e boletim](design/index.html) ou [estudo e conversa](design/fluxos.html) localmente em um navegador. São quatro demonstrações web com dados fictícios. O chat simula erro e reenvio sem chamar uma IA. Não há APK neste pacote.
-
-## MCP local opcional
-
-Use um ambiente virtual e instale as dependências apenas para o servidor.
-
-    python -m venv .venv
-    .venv/bin/python -m pip install -r requirements-mcp.txt
-    .venv/bin/python testar_mcp.py
-
-Em um cliente MCP que aceite stdio, configure o executável Python do ambiente e o caminho absoluto do script. Exemplo em TOML para clientes compatíveis:
-
-    [mcp_servers.codex_draw]
-    command = "/caminho/Codex-draw/.venv/bin/python"
-    args = ["/caminho/Codex-draw/servidor.py"]
-
-No Windows use o executável em .venv/Scripts/python.exe. As ferramentas são recomendar(pedido), listar() e consultar(referencia). Consulte metodo, pedidos, componentes, revisao, exemplos ou fluxos. O servidor não altera projetos e não oferece um endereço remoto para o aplicativo do celular.
 
 ## Testes
 

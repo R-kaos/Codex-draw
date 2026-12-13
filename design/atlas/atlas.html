@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas • Codex-draw 06</title>
+<title>Atlas • Codex-draw 07</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1720px;background:#16191a;color:#f5f3ea;font:16px/1.5 system-ui;padding:clamp(12px,2.8vw,48px)}
 header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
@@ -23,13 +23,52 @@ details{margin:12px 0}textarea{width:100%;height:40vh;font:14px monospace}
 .expanded iframe{height:calc(100dvh - 96px)}.expanded #name{display:none}
 #status{font-size:14px}p{max-width:62ch}
 @media(max-width:740px){main{display:block}header{padding-bottom:10px;font-size:18px}h1{display:none}nav{margin:12px 0}nav button{padding:7px 9px;font-size:14px}#options,#name{display:none}#select{display:block}aside{display:grid;grid-template-columns:1fr 1.15fr;gap:6px}aside>*{min-width:0}aside input,select{padding:8px;margin-bottom:6px}iframe{height:62dvh}.row{margin-bottom:6px}.row button{min-width:44px}footer{margin-top:4px}}
+#prompt{display:block;height:190px;margin:10px 0}
+.params{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.params input,.params select{display:block;width:100%;margin:6px 0}
+.params label{min-width:0}
+#copied{display:block}#brief summary{display:flex;width:fit-content;align-items:center;gap:12px;font-size:14px}
+#brief summary:before{content:'+'}#brief[open] summary:before{content:'−'}
+#brief[hidden],.expanded #brief{display:none}
+nav{flex-wrap:nowrap;overflow:auto;padding-bottom:6px;scrollbar-width:thin;scrollbar-color:#738081 transparent}
+nav button{flex:none;border-radius:99px}
+footer{justify-content:flex-start}
+footer button{flex:auto}
+@media(max-width:740px){
+ body{padding:12px}
+ nav{margin:10px -12px 4px;padding:0 12px 8px}
+ #brief{margin:3px 0 7px}
+ #brief summary{padding:6px 12px;min-height:42px}
+ iframe{height:calc(100dvh - 372px);min-height:380px}
+ footer button{font-size:14px;padding:8px 9px}
+}
+@media(min-width:741px){nav{flex-wrap:wrap}}
+#advisor summary{border:0;border-radius:0;text-align:left;background:none;padding:10px 0;font-weight:550;color:#ffae89}
+#advisor{margin:0}
+#advisor form{max-width:690px}
+.query{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}
+.query textarea{height:68px;font:inherit;background:#212526;color:inherit;padding:7px;border-radius:8px;min-width:135px;flex:1;cursor:text}
+.query button{background:#ff916b;color:#221814}
+#suggest button{margin:0 8px 8px 0}
+#suggest{margin-bottom:8px;max-width:72ch}
+#suggest p{margin:14px 0 12px}
+#advisor:not([open])+nav{margin-top:0}
+@media(max-width:740px){#advisor summary{font-size:14px}iframe{height:calc(100dvh - 420px)}.query button{font-size:14px}}
 </style>
-<header><span><b>✳</b> Codex-draw</span><small>ATLAS / 06</small></header>
-<h1>Oficina de interfaces</h1>
+<header><span><b>✳</b> Codex-draw</span><small>ATLAS / 07</small></header>
+<h1>Biblioteca de interfaces</h1>
+<details id="advisor"><summary>Começar com um pedido</summary>
+<form><label for="idea">O que vamos criar?</label><div class="query"><textarea id="idea" rows="2" maxlength="360" required placeholder="Ex. site de barbearia"></textarea><button>Buscar ideias</button></div></form>
+<div id="suggest" aria-live="polite"></div></details>
 <nav aria-label="Bibliotecas"></nav>
 <main><aside><input type="search" placeholder="Pesquisar" aria-label="Pesquisar na seção"><select id="select" aria-label="Escolher exemplo"></select><div id="options"></div></aside>
 <section id="stage">
 <div class="row"><span id="name"></span><small id="count" role="status"></small><div><button id="prev" aria-label="Anterior">←</button> <button id="next" aria-label="Próximo">→</button> <button id="expand">Ampliar</button></div></div>
+<details id="brief"><summary>Adaptar prompt</summary><div class="params">
+<label>Nome da marca<input id="brand" maxlength="80" placeholder="Usar nome original"></label>
+<label>Trecho<select id="part"><option>Projeto inteiro</option><option>Abertura</option><option>Interação</option><option>Revisão</option></select></label>
+</div><textarea readonly aria-label="Prompt preparado" id="prompt"></textarea>
+<button id="copyBrief">Copiar prompt</button> <button id="saveBrief">Baixar texto</button><output id="copied"></output></details>
 <iframe title="Prévia" sandbox="allow-scripts allow-modals allow-downloads"></iframe>
 <footer><button id="download">Baixar</button><button id="extra">Fonte</button><button id="copy">Copiar</button></footer>
 <div id="status" role="status"></div>
@@ -46,29 +85,40 @@ if(library.motionApp){
  areas.push('Estudos')
  labels.push(['Lume, Pulso e Órbita'])
 }
+const actionIndex=areas.length
+areas.push('Interações')
+labels.push(pieces.map(x=>x[0]))
+const objectIndex=areas.length
+if(library.materialApp){
+ areas.push('Matéria')
+ labels.push(materialBriefs.map(x=>x[0]))
+}
 const $=x=>document.querySelector(x)
 let area=0,rows=[],pos=0,main='',extra='',ext='',suffix='',file=''
 function btn(text,fn){let b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
-function openArea(a){
- area=a;$('input').value=''
+function openArea(a,index=0){
+ area=a;$('input[type=search]').value=''
  $('nav').replaceChildren(...areas.map((x,j)=>{let b=btn(x+' '+labels[j].length,()=>openArea(j));b.setAttribute('aria-pressed',j===a);return b}))
- filter()
+ const current=$('nav').children[a]
+ $('nav').scrollLeft=current.offsetLeft-$('nav').clientWidth/2+current.clientWidth/2
+ filter(index)
 }
 function normal(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
-function filter(){
+function filter(index=0){
  const options=$('#options'),select=$('#select')
  rows=[];options.replaceChildren();select.replaceChildren()
  labels[area].forEach((name,i)=>{
   const tags=[0,2].includes(area)?projects[i].tags:area===1||area===7?pairs[i].goal:''
-  if(!normal(name+' '+serial(i)+' '+tags).includes(normal($('input').value.trim())))return
+  if(!normal(name+' '+serial(i)+' '+tags).includes(normal($('input[type=search]').value.trim())))return
   const j=rows.push(i)-1,b=btn('',()=>show(j));b.innerHTML='<span>'+serial(i)+'</span>'+name
   options.append(b);select.add(new Option(serial(i)+' '+name))
  })
  $('#stage').hidden=!rows.length
- if(rows.length)show(0)
+ if(rows.length)show(index)
  else{select.add(new Option('Sem resultados'));options.textContent='Tente outro termo';$('iframe').srcdoc=''}
 }
 function show(n){
+ chosen=null
  pos=(n+rows.length)%rows.length
  const i=rows[pos],title=labels[area][i]
  $('#select').selectedIndex=pos
@@ -85,24 +135,58 @@ function show(n){
  if(area===5){main=gesture(i);ext='css';preview=sheet(title,basics+'body{display:grid;place-items:center;height:95vh;background:#131e2d;color:#ffd5a1}div{font:60px Georgia}'+main,'<div class="cd'+serial(i)+'">'+title+'</div><button>Repetir</button>',"document.querySelector('button').onclick=()=>document.querySelector('div').getAnimations().forEach(x=>{x.cancel();x.play()})")}
  if(area===6){main=effect(i);extra=shader(title,Object.keys(finishes)[i%5]);suffix='frag'}
  if(area===7){main=handbook(i);extra=system(i).css;suffix='css'}
- if(area===8){
+ if(areas[area]==="Estudos"){
   main=library.motionApp
   $('#status').textContent='Use Projetos para trocar de experiência. Baixe o HTML para abrir em tela cheia.'
  }
+ $('#brief').hidden=area>1&&area!==objectIndex
+ if(area===1)renderBrief()
+ if(area===0){
+  extra=projects[i].art;suffix='svg'
+  renderBrief()
+ }
+ if(area===actionIndex){
+  const {html,code,name}=exportPiece(i)
+  main=html;extra=code;suffix='js'
+  $('#status').textContent='Após importar o JS, use <'+name+'></'+name+'>. Escute cd-change para receber o valor.'
+ }
+ if(area===objectIndex){
+  main=library.materialApp.replace('<body>','<body data-start="'+materialBriefs[i][1]+'">')
+  renderBrief()
+  $('#status').textContent='O download e o prompt seguem a opção selecionada na galeria. Use o menu interno para experimentar as outras cenas.'
+ }
  file='cd-'+normal(areas[area]).replaceAll(' ','-')+'-'+serial(i)
  $('iframe').title=title;$('iframe').srcdoc=preview||main
- $('textarea').value=main;$('#download').textContent='Baixar '+ext.toUpperCase()
+ $('#source textarea').value=main;$('#download').textContent='Baixar '+ext.toUpperCase()
  $('#extra').hidden=!extra;$('#extra').textContent='Baixar '+suffix.toUpperCase()
 }
 function save(data,ext){
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([data],{type:'application/octet-stream'}));a.download=file+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
+function renderBrief(){
+ $('#prompt').value=(area===objectIndex?sceneDirection:area===1?appDirection:direction)(rows[pos],$('#brand').value,$('#part').selectedIndex)
+ if(chosen)$('#prompt').value=adapted(chosen.route,area,$('#prompt').value)
+ $('#copied').textContent='' 
+}
+$('#brand').oninput=renderBrief
+$('#part').onchange=renderBrief
+$('#saveBrief').onclick=()=>save($('#prompt').value,'md')
+$('#copyBrief').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('#prompt').value);$('#copied').textContent='Prompt copiado'}
+ catch{$('#prompt').focus();$('#prompt').select();$('#copied').textContent='Use Copiar no menu de seleção.'}
+}
 $('#download').onclick=()=>save(main,ext)
 $('#extra').onclick=()=>save(extra,suffix)
-$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(main);$('#status').textContent='Copiado'}catch{$('#source').open=true;$('textarea').select();$('#status').textContent='Use Copiar no menu do dispositivo.'}}
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(main);$('#status').textContent='Copiado'}catch{$('#source').open=true;$('#source textarea').select();$('#status').textContent='Use Copiar no menu do dispositivo.'}}
 $('#prev').onclick=()=>show(pos-1);$('#next').onclick=()=>show(pos+1)
 $('#expand').onclick=()=>$('#expand').textContent=$('#stage').classList.toggle('expanded')?'Reduzir':'Ampliar'
+addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&$('#stage').classList.contains('expanded'))$('#expand').click()
+ if(e.key==='k'&&(e.ctrlKey||e.metaKey)){e.preventDefault();$('input[type=search]').focus()}
+})
 $('#select').onchange=()=>show($('#select').selectedIndex)
-$('input').oninput=filter;openArea(0)
+$('input[type=search]').oninput=()=>filter()
+/*ADVISOR*/
+openArea(0)
 </script></html>

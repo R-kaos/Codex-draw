@@ -1,0 +1,102 @@
+faixa|101522 f9f5ed ff9872|Desenhe uma onda.|Mude os ciclos e veja a mesma curva ocupar outro espaço.|Afinar onda|Crie profundidade sobrepondo curvas de mesma espessura.
+livro|f5eddb 242018 ad3022|O peso da palavra.|Escreva uma frase e compare o ritmo de diferentes famílias tipográficas.|Provar fontes|Faça das próprias letras a imagem principal.
+placa|e4f459 121b1c 283693|Dá para ler?|Descubra se duas cores funcionam juntas antes de fechar a paleta.|Testar contraste|Mantenha a razão numérica tão legível quanto a amostra.
+tela|172820 f6e9d2 f59499|Ponto por ponto.|Acenda os fios de uma trama quadriculada e inverta o desenho.|Tecer padrão|Alinhe títulos e controles ao passo da grade.
+capa|191432 f8f6ee f3aa65|De uma cor à outra.|Encontre o ângulo da transição e leve o código CSS com você.|Criar gradiente|Dê ao campo de cor a largura da página e preserve o texto fora dele.
+ritmo|fc5228 1a1514 261c1b|Encontre o pulso.|Um metrônomo visual para ensaiar no seu tempo.|Marcar ritmo|Use o movimento como indicação de tempo e ofereça pausa.
+planta|e3e9ee 18304d 124bb4|Vire a caixa.|Dois eixos de rotação para entender um volume por todos os lados.|Girar volume|Relacione a face visível ao valor de cada eixo.
+janela|2a2424 fff3d8 ff9f70|Entre foco e névoa.|Compare nitidez e escala no mesmo enquadramento.|Ajustar lente|Mantenha comandos nítidos sobre a área desfocada.
+pauta|fff3d6 282216 923912|Outro tom.|Transponha a mesma sequência de acordes para uma região mais confortável.|Transpor agora|Use cifras com largura estável ao trocar de tom.
+cartaz|17131e fbf9f5 98e6ef|A luz se soma.|Misture canais de vermelho, verde e azul até encontrar uma cor.|Misturar luz|Repita os três círculos de luz como controle de intensidade.
+placa|242124 f5f3ed a7dc65|Uma ideia em pixels.|Marque cada ponto da matriz e veja uma pequena imagem ganhar forma.|Desenhar ícone|Preserve o aspecto quadrado mesmo com fonte ampliada.
+faixa|eeede9 182427 b12818|Quadro a quadro.|Converta um quadro em segundos usando a taxa escolhida.|Abrir linha do tempo|Mostre quadros e tempo na mesma régua.
+tela|3b172a ffead3 ffaf72|Geometria em flor.|Combine repetição e ângulo em uma rosácea de pétalas móveis.|Criar rosácea|Deixe o centro fixo ao mudar o número de pétalas.
+planta|15191c f6f5e7 f2ae45|O que fica no quadro?|Calcule a altura de uma imagem a partir do formato e da largura.|Enquadrar|Diferencie margem de corte e dimensão final.
+ritmo|ece4ff 22163c 5834a8|Oitavas na mão.|Explore as notas no teclado e descubra suas frequências.|Tocar piano|Dê às teclas prioridade sobre a notação técnica.
+livro|ffefce 27251b 94321d|Assine com iniciais.|Transforme um nome em um estudo de monograma com moldura.|Compor marca|Equilibre letras estreitas e largas dentro do selo.
+janela|162c33 faf3df 91dfc2|Antes e depois.|Deslize a linha de corte para comparar duas versões da gravura.|Revelar imagem|Fixe as duas camadas no mesmo ponto de registro.
+pauta|fff2da 342218 a32f10|Cada um com sua parte.|Inclua o serviço e divida o valor da mesa sem fazer conta de cabeça.|Dividir a conta|Faça o resumo lembrar uma comanda com colunas decimais.
+janela|f7e9cc 402919 973313|Comece pela farinha.|Acerte a quantidade de água para a massa que você quer preparar.|Calcular a massa|Apresente o peso de cada ingrediente junto da proporção.
+ritmo|102119 f4ffe8 c7ff41|Seu ritmo por km.|Transforme distância e tempo em um ritmo para comparar seus treinos.|Ver meu ritmo|Reserve a maior escala para minutos por quilômetro.
+tela|dbe9e7 102f34 994136|Cor na medida.|Desconte as aberturas e estime a tinta para as paredes.|Medir paredes|Diferencie a área pintada dos vãos pela forma.
+placa|1b273a f5f4e9 ffd56a|Tudo no seu lugar.|Anote onde deixou seus objetos e encontre cada um pelo nome.|Guardar objeto|Use etiquetas curtas e destaque a localização na busca.
+faixa|f6d249 182527 242352|O próximo trem.|Escolha uma hora e consulte o próximo embarque em uma linha simulada.|Consultar partida|Organize horários como um painel de estação.
+livro|251e19 ffead0 e99457|O ritual do filtro.|Pese o café e escolha a proporção de água para a sua xícara.|Preparar café|Separe a primeira infusão do volume total sem somá-la duas vezes.
+planta|efeee4 153932 9f321d|A estrada em reais.|Estime o combustível da viagem de ida ou do percurso completo.|Calcular viagem|Faça a direção de volta acompanhar a opção selecionada.
+janela|eaf0d4 1d3b2d 724017|Tempo de colher.|Escolha o cultivo e planeje uma janela ilustrativa de colheita.|Planejar horta|Use uma folha como referência de escala para o calendário.
+cartaz|2b348f fff9e7 ffb688|Cabe mais uma peça?|Some os pesos antes de fechar a mala e compare com o limite do exemplo.|Pesar bagagem|Mostre o excesso em texto junto do marcador.
+planta|e5e7dc 26323b 94411f|Do real ao papel.|Converta uma medida para a escala do seu desenho.|Converter escala|Mantenha a unidade de origem visível durante a conversão.
+faixa|151721 eeeefd b7baff|Até depois da meia-noite.|Calcule o tempo de um turno descontando o intervalo.|Conferir horas|Sinalize a virada de dia sem apagar a hora inicial.
+tela|ffd8c2 42271b 92340f|Aproveite cada corte.|Compare a peça inteira com os retalhos que cabem na superfície.|Planejar cortes|Separe a contagem de peças da área excedente.
+placa|e5f1fb 192c3b 074ab8|Qual rende mais?|Compare o preço por unidade de duas embalagens.|Comparar preços|Alinhe embalagens pela base e normalize a unidade.
+janela|132e43 e4fbf4 86d8fe|Quanto cabe da chuva?|Use a área do telhado e a precipitação para estimar a captação.|Estimar volume|Acompanhe o nível da água com uma escala textual.
+pauta|fff6e4 29272a 953121|Quem é o próximo?|Organize a fila de uma sessão e chame uma senha de cada vez.|Abrir fila|Separe a senha atual das que ainda aguardam.
+livro|312548 f5e8dc fdb971|Uma hora em comum.|Compare os horários de duas cidades para combinar um encontro.|Comparar fusos|Mostre a data local quando os fusos cruzarem a meia-noite.
+planta|101d26 effcff 68cfc2|Caminhos em paralelo.|Simule dois resistores e confira a resistência equivalente.|Resolver circuito|Use linhas horizontais para distinguir os dois ramos.
+pauta|f6f1df 1b3041 185692|Depois da recuperação.|Compare a nota do ano com o resultado do estudo independente.|Simular nota|Preserve os dois valores antes de mostrar o resultado da regra escolar.
+placa|1a201d ecfff3 9fe577|Oito posições.|Ligue e desligue bits para observar o valor decimal.|Contar em binário|Alinhe os bits com suas potências de dois.
+planta|e3edff 163772 982619|Atravessando a diagonal.|Descubra a hipotenusa a partir das duas medidas perpendiculares.|Calcular lado|Mantenha o marcador de ângulo reto junto aos catetos.
+cartaz|f4aec0 451d31 5e1847|Uma parte do todo.|Compare numerador e denominador em uma representação visual.|Explorar frações|Use setores preenchidos e contornos para representar a divisão.
+tela|193830 fff5d8 f9db69|De país em país.|Teste se você sabe localizar uma capital pelo nome do país.|Começar rodada|Mantenha a pergunta no mesmo lugar ao trocar de país.
+capa|0c1225 f4ebd9 fcb880|Uma volta ao Sol.|Ajuste a excentricidade de uma órbita idealizada.|Explorar órbita|Marque a posição do foco sem confundir trajetória e dimensão física.
+livro|eae2fa 322545 6c3c88|Uma palavra por vez.|Confira o significado e passe para a próxima palavra em inglês.|Estudar palavras|Diferencie frente e verso pela composição tipográfica.
+pauta|fff6ce 211f19 9e3612|Multiplique até um.|Abra um fatorial para entender de onde vem o resultado.|Ver fatores|Deixe a cadeia quebrar apenas entre fatores.
+planta|152447 eef7ff 8fe4ef|Ache o ponto.|Mova um par de coordenadas pelos quadrantes do plano.|Posicionar ponto|Alinhe os sinais dos eixos à posição do ponto.
+livro|efe3ca 282722 a13223|Traço livre.|Copie a frase no teclado e confira o texto digitado.|Abrir caderno|Mantenha a frase original próxima do campo de digitação.
+cartaz|163a3c e9fcf7 83eac0|Água em equilíbrio.|Ajuste os coeficientes da reação e compare os átomos de cada lado.|Balancear|Agrupe átomos por molécula e identifique cada elemento por letra.
+pauta|fcbe7e 34251c 5a2716|O que sobra?|Veja o quociente e o resto de uma divisão inteira.|Fazer divisão|Separe quociente e resto em posições estáveis.
+faixa|e6f3d4 172e27 88300d|Onde a curva cruza?|Ajuste a equação e acompanhe o desenho da parábola.|Traçar curva|Mantenha os eixos presentes quando não houver raiz real.
+ritmo|292421 fff9da fbc26b|Pontos e traços.|Transforme um texto em uma sequência de sinais Morse.|Traduzir sinais|Separe os intervalos entre letras e palavras.
+pauta|24263a f4efff f0aef0|No meio dos dados.|Compare a média e a mediana de uma lista de números.|Analisar série|Mostre como um extremo altera as duas medidas.
+placa|dce5ec 172834 184bb0|Se isto, então aquilo.|Alterne entradas e teste a saída de uma porta lógica.|Testar lógica|Nomeie entradas e saída junto dos conectores.
+placa|ffca55 261a27 59213e|Três em linha.|Alterne as jogadas e dispute a diagonal antes do outro jogador.|Abrir tabuleiro|Reserve o mesmo tamanho às nove casas e destaque a vez.
+tela|071f28 f5fcda d5ff41|A última luz.|Cada toque inverte as casas vizinhas. Encontre o caminho até o escuro.|Apagar luzes|Mostre o alcance de uma jogada no desenho do painel.
+ritmo|f6ece0 2a2424 b7221b|Mire no centro.|Acompanhe o alvo e conte dez acertos.|Iniciar desafio|Preserve uma margem de toque ao redor do alvo.
+planta|212124 fff3df f7a556|Descubra a senha.|Use cada pista para aproximar seu palpite do número secreto.|Dar palpite|Deixe a última pista visível enquanto a próxima tentativa é digitada.
+janela|e5d9ef 422638 782451|Onde estava o par?|Revele duas peças por vez e guarde a posição de cada figura.|Virar peças|Mantenha o tamanho das peças ao revelar o conteúdo.
+faixa|213a37 f7f6e9 ffba82|Um, dois ou três.|Decida quantos palitos retirar em cada turno.|Escolher jogada|Agrupe os palitos restantes em conjuntos contáveis.
+livro|f5e9d9 322120 93391c|Letra por letra.|Teste as letras do alfabeto para revelar uma palavra escondida.|Descobrir palavra|Registre os palpites sem deslocar a linha da palavra.
+janela|152f22 f9fad6 a4df84|Daqui até a margem.|Planeje saltos de duas ou três casas até a outra margem.|Cruzar o rio|Dê a cada pedra uma posição identificável.
+planta|f3efdb 293537 973217|O menor caminho.|Encontre uma rota pelo tabuleiro com poucos passos.|Traçar rota|Diferencie origem, obstáculos e destino por silhueta.
+cartaz|382930 ffe5b7 f3b959|Que lado cai?|Lance uma moeda virtual e acompanhe os resultados.|Lançar moeda|Marque os lados da moeda com formas reconhecíveis.
+placa|e9ff95 18332a 284432|Chegue a vinte e quatro.|Combine números e operações até chegar ao valor exato.|Montar expressão|Separe números disponíveis dos operadores.
+faixa|192444 f7f5ff b5a3ff|O que vem depois?|Leia os termos e tente encontrar o próximo valor do padrão.|Completar série|Mantenha uma vaga visível para a próxima posição.
+tela|ffcdb6 3a2720 802c24|Uma torre por vez.|Transfira os discos sem colocar um maior sobre um menor.|Mover discos|Diferencie os diâmetros antes de aplicar cor.
+planta|263e53 f2f2e4 f6c083|Pesos iguais.|Ajuste os dois lados da balança até o ponto de equilíbrio.|Equilibrar|Prenda a rotação ao pivô central.
+cartaz|941f32 fff4d5 ffe597|Dois dados, uma soma.|Role os dados e observe quantas vezes aparece o sete.|Rolar dados|Mantenha a soma ao lado dos dados e a frequência logo abaixo.
+livro|eff0d9 2d322b 763624|As palavras no lugar.|Reorganize os termos até a frase fazer sentido.|Montar frase|Mostre o espaço ocupado por cada termo antes da confirmação.
+ritmo|231a35 fff4ea ff9662|Par ou ímpar?|Observe o último algarismo e classifique o número.|Jogar agora|Indique se a classificação estava certa antes de seguir.
+capa|1b161b fff0d5 f48064|Luzes da última sessão.|Escolha seu lugar na sala e confira a soma dos ingressos de demonstração.|Escolher poltrona|Curve as fileiras em direção à tela e marque o corredor central.
+janela|eee6d7 283a3b 8f361e|Casas à beira-mar.|Visite o pátio, o estúdio e a varanda neste estudo de volumes.|Explorar casas|Mantenha a moldura estável ao alternar os três pontos de vista.
+livro|eeeada 222725 973026|A primeira página.|Alterne a diagramação de uma crônica de domingo.|Ler jornal|Faça manchete e coluna lateral seguirem o mesmo eixo.
+ritmo|2c1541 fff6db f9ee59|A noite em dois palcos.|Confira os horários de uma programação musical de demonstração.|Montar roteiro|Use o palco como referência fixa e dê destaque ao próximo horário.
+tela|e7dcd4 282424 923c2a|A imagem por dentro.|Separe as camadas para estudar a construção de uma gravura.|Ver camadas|Preserve a posição do recorte ao esconder uma camada.
+pauta|143c31 f8e7cd ffbd7e|À mesa, a estação.|Filtre os pratos de um menu ilustrativo e confira a sua seleção.|Abrir cardápio|Alinhe preços pela vírgula e diferencie ingredientes da descrição.
+livro|ffe4e6 552331 7e254b|Um verso de cada vez.|Desdobre o poema e descubra como cada linha muda a leitura.|Ler poema|Respeite a quebra autoral e dê espaço ao silêncio entre versos.
+cartaz|15171c eeeada ff724a|Do outro lado do disco.|Vire o álbum e explore as faixas da seleção.|Virar o disco|Vincule o movimento circular ao lado selecionado.
+planta|f6edda 153937 993721|Centro a pé.|Avance pelas paradas de um passeio ilustrativo pelo centro.|Ver percurso|Numere as paradas na mesma ordem do roteiro.
+livro|293529 fcefd9 eeb779|Entre páginas.|Vote no próximo livro do clube e mude a escolha quando quiser.|Abrir estante|Use as lombadas como índice e marque o livro escolhido.
+janela|f1dfbd 393024 8c301e|Uma serra no envelope.|Escreva um recado curto e veja como fica no cartão-postal.|Escrever postal|Combine a linha da serra com a margem do selo.
+faixa|193047 fff0db fdae73|A passagem do tempo.|Viaje pelos períodos de uma linha histórica interativa.|Explorar períodos|Faça as datas acompanharem a posição na cronologia.
+tela|f4e5d0 462a24 9d3021|Formas de barro.|Compare peças de cerâmica e encontre o acabamento preferido.|Ver coleção|Alinhe as bases das peças para comparar suas silhuetas.
+capa|301926 faf0e3 fe967b|Quando a cortina abre.|Acompanhe as falas de um ensaio em uma cena curta.|Começar ensaio|Deixe a fala atual em destaque e a próxima em espera.
+cartaz|eee5cd 202323 b82d21|A rua em cartaz.|Explore uma coleção de pôsteres por composição e cor.|Ver cartazes|Preserve a proporção original de cada impresso.
+ritmo|111e3b fbefe5 e1adff|O inverno tem palco.|Combine entradas inteiras e meias para um festival fictício.|Simular ingressos|Deixe as categorias lado a lado e o subtotal na sequência.
+faixa|fde8bb 253439 7c3719|Histórias no ar.|Gire o seletor para descobrir fragmentos de uma história em texto.|Sintonizar|Alinhe a marca de frequência com o fragmento de texto.
+placa|e7ebef 172a36 1651a5|Da fila à entrega.|Mova uma tarefa pelas etapas da mesa de trabalho.|Organizar tarefas|Conserve o nome da tarefa ao mudar de etapa.
+tela|18221d f1f3df e3e880|Uma coisa por vez.|Reserve um intervalo para se concentrar e acompanhe os segundos.|Iniciar sessão|Mantenha o tempo legível com a tela em repouso.
+pauta|f2e4d3 2d3336 813933|A vez de cada um.|Distribua os nomes da equipe em uma escala de revezamento.|Montar escala|Destaque o par pessoa e turno, com leitura por linha.
+planta|28334b fff3e9 fbb35c|O que vem primeiro?|Separe o urgente do importante em quatro quadrantes.|Classificar tarefa|Preserve os títulos dos eixos mesmo empilhando a matriz.
+ritmo|e86543 231e21 251526|A próxima faixa.|Mude a ordem das músicas em uma fila de reprodução ilustrativa.|Editar fila|Destaque a faixa no topo sem alterar sua numeração.
+livro|f5f2e2 1f3137 93401f|Um assunto por nota.|Escreva um lembrete e recupere as anotações por tema.|Criar nota|Deixe o título junto ao conteúdo ao filtrar.
+placa|12262b f0f7e6 8eeacf|Na hora de repor.|Ajuste as quantidades e confira o limite de estoque.|Conferir estoque|Indique a falta em unidades além da cor.
+faixa|f6eece 282526 a52720|Uma série de etiquetas.|Defina o início da numeração e prepare uma folha para impressão.|Gerar etiquetas|Separe a folha dos comandos na impressão.
+pauta|233025 f3eedc f6b978|O tempo de cada pauta.|Divida a reunião em assuntos e confira a duração total.|Montar pauta|Mantenha a soma à vista ao acrescentar um assunto.
+tela|252445 fef3e7 e3b8ff|Sete dias à vista.|Marque as práticas da semana e acompanhe sua constância.|Marcar semana|Deixe o dia atual identificável mesmo sem cor.
+cartaz|f7e9d5 312f29 853e1a|Para onde vai o mês?|Distribua valores por categoria e observe o orçamento restante.|Planejar mês|Use a mesma unidade nos gastos e no saldo.
+placa|182941 f9f5e9 aef26e|Lados da partida.|Distribua os participantes por equipes e confira o sorteio.|Formar times|Mantenha nomes longos legíveis nas duas colunas.
+pauta|e8eddf 273032 88321e|Cada linha uma vez.|Cole uma lista e remova entradas repetidas.|Limpar lista|Mantenha a ordem da primeira ocorrência.
+livro|30231e f7ead1 f4ba77|Tempo de leitura.|Cole um trecho para estimar o tempo e contar as palavras.|Analisar texto|Use uma coluna confortável de leitura e medidas à margem.
+faixa|182e48 ebf5f5 8bdcf5|Arquivos em ordem.|Experimente um padrão de nomes antes de alterar seus arquivos fora daqui.|Simular nomes|Alinhe o nome anterior e a prévia lado a lado.
+ritmo|ffdbac 402721 802723|Faltam quantos dias?|Marque uma data e acompanhe o intervalo até ela.|Escolher data|Evite mudanças de largura quando os números virarem.
+planta|102d28 f1f1d9 ffbc7c|O peso de uma escolha.|Compare alternativas dando mais importância ao que importa para você.|Comparar opções|Mostre em cada nota a influência do peso escolhido.

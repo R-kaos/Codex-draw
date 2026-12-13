@@ -82,6 +82,21 @@ def movimento(original, texto, perfil, nativo):
     if perfil in {"dados", "chat", "financas", "agenda", "escola", "listas"} or tem("checkout", "login", "formulario"):
         return simples("Manter leitura e entrada de dados estáveis. Reservar transições para feedback.")
 
+    for code, words, benefit in [
+        ("movel", ("marcenaria","moveis","movel","poltrona","carpintaria","mobiliario"), "Girar o produto e ver o efeito de cada acabamento."),
+        ("casa", ("arquitetura","arquiteto","arquiteta","maquete","interiores"), "Ligar a volumetria à planta sem trocar de página."),
+        ("ceu", ("observatorio","telescopio","eclipse"), "Revelar duas condições de luz na mesma paisagem."),
+    ]:
+        if not tem(*words):
+            continue
+        sky = code == "ceu"
+        if not sky and (bloqueia("webgl|3d|bibliotecas?|dependencias?|three js|frameworks?") or tem("leve","html puro","css puro")):
+            return simples("Usar vistas estáticas com legendas e controles nativos.")
+        return dict(modo="adaptativo", motivo=benefit, recursos=["Canvas 2D" if sky else "Three.js"],
+                    abrir="atlas/cena/materia/dist/Materia.html#" + code,
+                    referencia="atlas/cena/materia/main.js",
+                    aceite="Verificar arrasto, alternativa por botão, exportação e acesso sem WebGL.")
+
     if tem("espaco", "astronomia", "planetas", "planeta", "particulas", "estrelas", "cosmos"):
         model, benefit, bits = "Orbita", "Comparar mundos com o contexto do céu preservado.", ["Particles", "BlurText"]
     elif perfil == "portfolio" or tem("galeria", "gravura", "galeria 3d", "acervo", "obras"):
@@ -115,6 +130,24 @@ def movimento(original, texto, perfil, nativo):
                 aceite="Manter rolagem nativa no toque. Testar pausa, movimento reduzido, teclado e falta de GPU.")
 
 
+def sugestoes(texto, app):
+    """Indica analogias e decisões de projeto sem confundir ferramentas com produtos finais."""
+    if __package__:
+        from .edicao.conectar import routes
+    else:
+        from edicao.conectar import routes
+    result=[]
+    for route in routes():
+        if not any(normalizar(t) in texto for t in route["terms"]):
+            continue
+        folder = "apps" if app else "sites"
+        numbers = [route["app"]] if app else route["sites"]
+        result.append(dict(adaptar=route["guide"],
+            exemplos=[f"atlas/dist/{folder}/{n:03}.html" for n in numbers],
+            prompts=[f"atlas/dist/prompts/{'apps/' if app else ''}{n:03}.md" for n in numbers]))
+    return result[:3]
+
+
 def planejar(pedido):
     original = texto = normalizar(pedido)
     def contem(termo):
@@ -140,6 +173,7 @@ def planejar(pedido):
     fundo, tinta, acao, direcao = ESTILOS[estilo]
     return {
         "perfil": foco["id"],
+        "analogias": sugestoes(texto, app and not web),
         "movimento": movimento(original, texto, foco["id"], app and not web),
         "referencias_locais": referencias(texto),
         "tecnologias_sugeridas": tecnologia(texto + (" offline " if " sem internet " in original or " sem rede " in original else "")),
