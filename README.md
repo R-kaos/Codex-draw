@@ -1,6 +1,31 @@
-# Codex-draw · RKAOS Design Engine 0.2.0
+# Codex-draw · RKAOS Design Engine 0.3.0
 
 Um guia de projeto para agentes que recebem pedidos curtos em português. O agente usa o contexto do produto para escolher uma direção, implementar a interação principal e conferir o resultado. A biblioteca funciona localmente. O planejador usa regras de texto e não treina um modelo.
+
+## Galeria para celular
+
+[Baixar o HTML portátil](https://raw.githubusercontent.com/R-kaos/Codex-draw/main/Codex-draw.html) • [Manual de reutilização](design/studio/USO.md)
+
+Abra o arquivo no navegador. Selecione uma seção, procure pelo tema e experimente o resultado. Copie o código ou salve um arquivo independente. A galeria funciona offline sem MCP. Os exemplos são protótipos front-end locais, sem cobrança, login ou serviços externos.
+
+| Seção | Quantidade exportável | Composição |
+|---|---:|---|
+| Sites | 102 | 6 fluxos × 17 temas |
+| Apps web | 51 | 3 fluxos × 17 temas |
+| Componentes | 320 | 16 famílias de controles e 16 de gráficos × 10 variantes |
+| Shaders | 50 | 10 campos de distância × 5 materiais GLSL |
+| Animações | 105 | 21 transformações × 5 sequências |
+| Tokens | 51 | 17 paletas × 3 escalas |
+
+Também é possível baixar as páginas agrupadas por tema em 17 sites de seis telas e 17 apps web de três telas. Esses agrupamentos reutilizam os mesmos fluxos. As quantidades indicam variações e não projetos independentes.
+
+Para regenerar o pacote e verificar o resultado usando Python, Playwright e Chromium com WebGL:
+
+    python empacotar.py
+    python testar_studio.py
+    python testar_projetos.py
+
+Os testes usam renderização por software para os shaders. O desempenho em dispositivos reais precisa de medição própria.
 
 ## Experimente em um minuto
 

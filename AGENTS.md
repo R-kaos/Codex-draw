@@ -20,3 +20,9 @@ Aplique este método ao criar ou revisar sites, aplicativos e componentes. Prese
 ## Evolução
 
 Ao corrigir uma falha recorrente na biblioteca, registre a condição, exemplo mínimo e teste de regressão sem dados do usuário. Não transfira histórico ou código privado de outros projetos. Mantenha os exemplos funcionais e a documentação coerente com os comandos.
+
+## Biblioteca prática 0.3
+
+Para tarefas de implementação, consulte design/studio/USO.md. Escolha o fluxo pelo objetivo, depois o tema. Identifique o que o pedido exige além do protótipo. Use a composição como ponto de partida e personalize textos, dados, hierarquia e arte. Não entregue rótulos de teste como conteúdo real. Não importe a galeria inteira para o produto.
+
+Ao integrar um efeito, registre o benefício, confira a alternativa sem GPU e teste movimento reduzido. Para app nativo traduza o comportamento para componentes da plataforma. Os modelos da galeria são web. A galeria funciona sem MCP.
