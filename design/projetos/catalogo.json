@@ -1,0 +1,818 @@
+[
+  {
+    "file": "001-interferencia.html",
+    "name": "Interferência",
+    "title": "Esculpir o som",
+    "category": "Imagem e som",
+    "test": "b=7|7 ciclos",
+    "tags": "seno osciloscópio áudio"
+  },
+  {
+    "file": "002-linotipo.html",
+    "name": "Linotipo",
+    "title": "Prova de tipos",
+    "category": "Imagem e som",
+    "test": "z=52|52 px",
+    "tags": "fonte tipografia texto"
+  },
+  {
+    "file": "003-farol.html",
+    "name": "Farol",
+    "title": "Contraste de cores",
+    "category": "Imagem e som",
+    "test": "f=#ffffff|Ajustar",
+    "tags": "paleta acessibilidade wcag"
+  },
+  {
+    "file": "004-seda.html",
+    "name": "Seda",
+    "title": "Tecelagem digital",
+    "category": "Imagem e som",
+    "test": "flip|21 pontos",
+    "tags": "xadrez mosaico bordado"
+  },
+  {
+    "file": "005-gradiente.html",
+    "name": "Gradiente",
+    "title": "Luz em dois tons",
+    "category": "Imagem e som",
+    "test": "g=45|45deg",
+    "tags": "degradê css cores"
+  },
+  {
+    "file": "006-pendulo.html",
+    "name": "Pêndulo",
+    "title": "Marcar o tempo",
+    "category": "Imagem e som",
+    "test": "b=120|120 BPM",
+    "tags": "metrônomo música bpm"
+  },
+  {
+    "file": "007-dobra.html",
+    "name": "Dobra",
+    "title": "Caixa em perspectiva",
+    "category": "Imagem e som",
+    "test": "y=90|90°",
+    "tags": "3d perspectiva cubo"
+  },
+  {
+    "file": "008-optica.html",
+    "name": "Óptica",
+    "title": "Simular o foco",
+    "category": "Imagem e som",
+    "test": "clear|0 px",
+    "tags": "fotografia filtro imagem"
+  },
+  {
+    "file": "009-pauta.html",
+    "name": "Pauta",
+    "title": "Transpor acordes",
+    "category": "Imagem e som",
+    "test": "up|C♯",
+    "tags": "violão tom harmonia"
+  },
+  {
+    "file": "010-pigmento.html",
+    "name": "Pigmento",
+    "title": "Misturar luz",
+    "category": "Imagem e som",
+    "test": "r=0|#005e1e",
+    "tags": "rgb hexadecimal cor"
+  },
+  {
+    "file": "011-matriz.html",
+    "name": "Matriz",
+    "title": "Compor um ícone",
+    "category": "Imagem e som",
+    "test": "wipe|0 pixels",
+    "tags": "pixel art desenho"
+  },
+  {
+    "file": "012-horizonte.html",
+    "name": "Horizonte",
+    "title": "Linha do tempo",
+    "category": "Imagem e som",
+    "test": "p=75|3 s + 3",
+    "tags": "fps vídeo quadro"
+  },
+  {
+    "file": "013-caleido.html",
+    "name": "Caleido",
+    "title": "Rosácea polar",
+    "category": "Imagem e som",
+    "test": "n=8|45°",
+    "tags": "flor arte generativa"
+  },
+  {
+    "file": "014-recorte.html",
+    "name": "Recorte",
+    "title": "Enquadrar a cena",
+    "category": "Imagem e som",
+    "test": "k=1/1|1080 × 1080",
+    "tags": "proporção formato vídeo"
+  },
+  {
+    "file": "015-tecla.html",
+    "name": "Tecla",
+    "title": "Piano de bolso",
+    "category": "Imagem e som",
+    "test": "k5|440 Hz",
+    "tags": "música teclado áudio"
+  },
+  {
+    "file": "016-simbolo.html",
+    "name": "Símbolo",
+    "title": "Monograma",
+    "category": "Imagem e som",
+    "test": "n=Lia Reis|LR",
+    "tags": "iniciais logotipo marca"
+  },
+  {
+    "file": "017-fenda.html",
+    "name": "Fenda",
+    "title": "Revelar a gravura",
+    "category": "Imagem e som",
+    "test": "x=72|72%",
+    "tags": "comparação antes depois"
+  },
+  {
+    "file": "018-mesa-12.html",
+    "name": "Mesa 12",
+    "title": "Dividir a conta",
+    "category": "Vida prática",
+    "test": "p=4|33",
+    "tags": "restaurante gorjeta"
+  },
+  {
+    "file": "019-fermento.html",
+    "name": "Fermento",
+    "title": "Pão da casa",
+    "category": "Vida prática",
+    "test": "h=70|350 g",
+    "tags": "receita fermento farinha"
+  },
+  {
+    "file": "020-volta.html",
+    "name": "Volta",
+    "title": "Ritmo de corrida",
+    "category": "Vida prática",
+    "test": "d=10|3:00",
+    "tags": "esporte distância treino"
+  },
+  {
+    "file": "021-parede.html",
+    "name": "Parede",
+    "title": "Pintura sem sobra",
+    "category": "Vida prática",
+    "test": "v=0|2,4 L",
+    "tags": "tinta litros reforma"
+  },
+  {
+    "file": "022-chaveiro.html",
+    "name": "Chaveiro",
+    "title": "Onde guardei?",
+    "category": "Vida prática",
+    "test": "add|Chave → Gaveta",
+    "tags": "objetos busca inventário"
+  },
+  {
+    "file": "023-vagao.html",
+    "name": "Vagão",
+    "title": "Próxima partida",
+    "category": "Vida prática",
+    "test": "t=21:50|10 min",
+    "tags": "ônibus transporte estação"
+  },
+  {
+    "file": "024-coador.html",
+    "name": "Coador",
+    "title": "Café filtrado",
+    "category": "Vida prática",
+    "test": "r=17|340 ml",
+    "tags": "barista receita"
+  },
+  {
+    "file": "025-carona.html",
+    "name": "Carona",
+    "title": "Custo da estrada",
+    "category": "Vida prática",
+    "test": "both|240",
+    "tags": "viagem combustível"
+  },
+  {
+    "file": "026-estacao.html",
+    "name": "Estação",
+    "title": "Quando colher?",
+    "category": "Vida prática",
+    "test": "p=Rabanete|29/03",
+    "tags": "horta jardim"
+  },
+  {
+    "file": "027-maleta.html",
+    "name": "Maleta",
+    "title": "Limite de bagagem",
+    "category": "Vida prática",
+    "test": "w=12;add|excesso de 2",
+    "tags": "viagem mala"
+  },
+  {
+    "file": "028-regua.html",
+    "name": "Régua",
+    "title": "Caber no papel",
+    "category": "Vida prática",
+    "test": "s=100|8 cm",
+    "tags": "escala arquitetura planta"
+  },
+  {
+    "file": "029-turno.html",
+    "name": "Turno",
+    "title": "Banco de horas",
+    "category": "Vida prática",
+    "test": "a=22:00;b=06:00|7 h",
+    "tags": "trabalho jornada"
+  },
+  {
+    "file": "030-retalho.html",
+    "name": "Retalho",
+    "title": "Plano de corte",
+    "category": "Vida prática",
+    "test": "c=20|28 peças",
+    "tags": "tecido costura"
+  },
+  {
+    "file": "031-cesto.html",
+    "name": "Cesto",
+    "title": "Comparar embalagens",
+    "category": "Vida prática",
+    "test": "a=5|A vence",
+    "tags": "preço mercado compras"
+  },
+  {
+    "file": "032-pingo.html",
+    "name": "Pingo",
+    "title": "Água de chuva",
+    "category": "Vida prática",
+    "test": "a=10|160 L",
+    "tags": "cisterna água"
+  },
+  {
+    "file": "033-posto.html",
+    "name": "Posto",
+    "title": "Fila de atendimento",
+    "category": "Vida prática",
+    "test": "newticket;call|A001",
+    "tags": "senha atendimento"
+  },
+  {
+    "file": "034-tempo-bom.html",
+    "name": "Tempo bom",
+    "title": "Fuso de encontro",
+    "category": "Vida prática",
+    "test": "z=Tóquio|00:00",
+    "tags": "hora mundo viagem"
+  },
+  {
+    "file": "035-ohm.html",
+    "name": "Ohm",
+    "title": "Resistores em paralelo",
+    "category": "Aprendizagem",
+    "test": "a=30|15 Ω",
+    "tags": "eletrotécnica circuito ohm"
+  },
+  {
+    "file": "036-e-i.html",
+    "name": "E.I.",
+    "title": "Simular recuperação",
+    "category": "Aprendizagem",
+    "test": "c=41|Final 60",
+    "tags": "escola nota recuperação escolar"
+  },
+  {
+    "file": "037-bit-a-bit.html",
+    "name": "Bit a bit",
+    "title": "Contador binário",
+    "category": "Aprendizagem",
+    "test": "x0;x7|129",
+    "tags": "computação bits"
+  },
+  {
+    "file": "038-vertice.html",
+    "name": "Vértice",
+    "title": "Triângulo retângulo",
+    "category": "Aprendizagem",
+    "test": "a=8;b=6|10",
+    "tags": "geometria pitágoras"
+  },
+  {
+    "file": "039-fracao.html",
+    "name": "Fração",
+    "title": "Partes de um todo",
+    "category": "Aprendizagem",
+    "test": "n=4|50%",
+    "tags": "porcentagem matemática"
+  },
+  {
+    "file": "040-meridiano.html",
+    "name": "Meridiano",
+    "title": "Capitais do mundo",
+    "category": "Aprendizagem",
+    "test": "ans0|Acertou",
+    "tags": "geografia quiz"
+  },
+  {
+    "file": "041-elipse.html",
+    "name": "Elipse",
+    "title": "Órbita ideal",
+    "category": "Aprendizagem",
+    "test": "e=50|0,5",
+    "tags": "astronomia planeta"
+  },
+  {
+    "file": "042-minuto.html",
+    "name": "Minuto",
+    "title": "Inglês de bolso",
+    "category": "Aprendizagem",
+    "test": "turn|ponte",
+    "tags": "idiomas flashcards"
+  },
+  {
+    "file": "043-fatorial.html",
+    "name": "Fatorial",
+    "title": "Abrir o produto",
+    "category": "Aprendizagem",
+    "test": "n=5;calc|120",
+    "tags": "matemática combinatória"
+  },
+  {
+    "file": "044-vetor.html",
+    "name": "Vetor",
+    "title": "Plano cartesiano",
+    "category": "Aprendizagem",
+    "test": "x=0|Distância 4",
+    "tags": "vetores coordenadas"
+  },
+  {
+    "file": "045-caligrafia.html",
+    "name": "Caligrafia",
+    "title": "Treino de escrita",
+    "category": "Aprendizagem",
+    "test": "t=O céu muda de cor.|Perfeito",
+    "tags": "português digitação"
+  },
+  {
+    "file": "046-quimica.html",
+    "name": "Química",
+    "title": "Balancear a água",
+    "category": "Aprendizagem",
+    "test": "h=2;w=2|balanceada",
+    "tags": "equação química"
+  },
+  {
+    "file": "047-segmento.html",
+    "name": "Segmento",
+    "title": "Divisão euclidiana",
+    "category": "Aprendizagem",
+    "test": "a=36|resto 0",
+    "tags": "matemática divisão"
+  },
+  {
+    "file": "048-raiz.html",
+    "name": "Raiz",
+    "title": "Parábola",
+    "category": "Aprendizagem",
+    "test": "c=5|Sem raízes",
+    "tags": "gráfico função quadrática"
+  },
+  {
+    "file": "049-traducao.html",
+    "name": "Tradução",
+    "title": "Código Morse",
+    "category": "Aprendizagem",
+    "test": "m=ABC|.- -... -.-.",
+    "tags": "telégrafo morse"
+  },
+  {
+    "file": "050-intervalo.html",
+    "name": "Intervalo",
+    "title": "Média e mediana",
+    "category": "Aprendizagem",
+    "test": "n=1 2 9|Mediana 2",
+    "tags": "estatística dados"
+  },
+  {
+    "file": "051-circuito.html",
+    "name": "Circuito",
+    "title": "Portas lógicas",
+    "category": "Aprendizagem",
+    "test": "a;b|Saída 1",
+    "tags": "eletrônica lógica"
+  },
+  {
+    "file": "052-nove.html",
+    "name": "Nove",
+    "title": "Três em linha",
+    "category": "Jogos e lógica",
+    "test": "b0;b3;b1;b4;b2|X venceu",
+    "tags": "jogo velha"
+  },
+  {
+    "file": "053-luzes.html",
+    "name": "Luzes",
+    "title": "Apague o painel",
+    "category": "Jogos e lógica",
+    "test": "x4|apagado",
+    "tags": "quebra cabeça luzes"
+  },
+  {
+    "file": "054-alvo.html",
+    "name": "Alvo",
+    "title": "Acerte dez",
+    "category": "Jogos e lógica",
+    "test": "field|1 / 10",
+    "tags": "pontaria toque"
+  },
+  {
+    "file": "055-cofre.html",
+    "name": "Cofre",
+    "title": "Número secreto",
+    "category": "Jogos e lógica",
+    "test": "g|Tentativa 1",
+    "tags": "adivinhar número"
+  },
+  {
+    "file": "056-eco.html",
+    "name": "Eco",
+    "title": "Pares ocultos",
+    "category": "Jogos e lógica",
+    "test": "c0|Encontre",
+    "tags": "memória cartas"
+  },
+  {
+    "file": "057-quinze.html",
+    "name": "Quinze",
+    "title": "Retire os palitos",
+    "category": "Jogos e lógica",
+    "test": "c|12 · Vez de 2",
+    "tags": "estratégia palitos"
+  },
+  {
+    "file": "058-vogal.html",
+    "name": "Vogal",
+    "title": "Palavra escondida",
+    "category": "Jogos e lógica",
+    "test": "l=a;g|__A__A",
+    "tags": "forca letras"
+  },
+  {
+    "file": "059-salto.html",
+    "name": "Salto",
+    "title": "Atravesse o rio",
+    "category": "Jogos e lógica",
+    "test": "a;a|Caiu",
+    "tags": "trilha saltos"
+  },
+  {
+    "file": "060-norte.html",
+    "name": "Norte",
+    "title": "Rota mínima",
+    "category": "Jogos e lógica",
+    "test": "d;d;d;r;r;r|Chegada",
+    "tags": "labirinto caminho"
+  },
+  {
+    "file": "061-virada.html",
+    "name": "Virada",
+    "title": "Cara ou coroa",
+    "category": "Jogos e lógica",
+    "test": "a|Rodadas 1",
+    "tags": "moeda sorte"
+  },
+  {
+    "file": "062-fusao.html",
+    "name": "Fusão",
+    "title": "Faça vinte e quatro",
+    "category": "Jogos e lógica",
+    "test": "x0;x1;op=Multiplicar;x2;x3|Acertou",
+    "tags": "aritmética operações"
+  },
+  {
+    "file": "063-sequencia.html",
+    "name": "Sequência",
+    "title": "Complete o padrão",
+    "category": "Jogos e lógica",
+    "test": "x=32;a|Acertos 1",
+    "tags": "padrão série"
+  },
+  {
+    "file": "064-disco.html",
+    "name": "Disco",
+    "title": "Torres de Hanói",
+    "category": "Jogos e lógica",
+    "test": "b0;b2|1 movimento",
+    "tags": "puzzle discos"
+  },
+  {
+    "file": "065-balanca.html",
+    "name": "Balança",
+    "title": "Pesos iguais",
+    "category": "Jogos e lógica",
+    "test": "w3;w8|Equilíbrio",
+    "tags": "peso equilíbrio"
+  },
+  {
+    "file": "066-soma-sete.html",
+    "name": "Soma sete",
+    "title": "Dois dados",
+    "category": "Jogos e lógica",
+    "test": "roll|Jogada 1",
+    "tags": "sorte dados"
+  },
+  {
+    "file": "067-encaixe.html",
+    "name": "Encaixe",
+    "title": "Ordene a frase",
+    "category": "Jogos e lógica",
+    "test": "x2;x1;x3;x0|Correto",
+    "tags": "gramática ordenar"
+  },
+  {
+    "file": "068-paridade.html",
+    "name": "Paridade",
+    "title": "Par ou ímpar?",
+    "category": "Jogos e lógica",
+    "test": "even|Série 1",
+    "tags": "números rapidez"
+  },
+  {
+    "file": "069-cine-aurora.html",
+    "name": "Cine Aurora",
+    "title": "Última sessão",
+    "category": "Cultura e páginas",
+    "test": "s0;s1|36",
+    "tags": "assentos cinema ingressos"
+  },
+  {
+    "file": "070-areia.html",
+    "name": "Areia",
+    "title": "Casas do litoral",
+    "category": "Cultura e páginas",
+    "test": "room=Varanda|03 · Sombra",
+    "tags": "arquitetura portfólio"
+  },
+  {
+    "file": "071-dobradura.html",
+    "name": "Dobradura",
+    "title": "Jornal da manhã",
+    "category": "Cultura e páginas",
+    "test": "mode|Coluna única",
+    "tags": "blog notícias reportagem leitura"
+  },
+  {
+    "file": "072-vigilia.html",
+    "name": "Vigília",
+    "title": "Palcos da noite",
+    "category": "Cultura e páginas",
+    "test": "b;p1|Neblina",
+    "tags": "evento música agenda shows"
+  },
+  {
+    "file": "073-corpo.html",
+    "name": "Corpo",
+    "title": "Exposição em camadas",
+    "category": "Cultura e páginas",
+    "test": "b|diagonal",
+    "tags": "galeria obra museu"
+  },
+  {
+    "file": "074-sabores.html",
+    "name": "Sabores",
+    "title": "Menu de estação",
+    "category": "Cultura e páginas",
+    "test": "f=Vegano|2 pratos",
+    "tags": "restaurante cardápio comida"
+  },
+  {
+    "file": "075-verso.html",
+    "name": "Verso",
+    "title": "Poema dobrável",
+    "category": "Cultura e páginas",
+    "test": "next|2 / 4",
+    "tags": "poesia livro"
+  },
+  {
+    "file": "076-selo-45.html",
+    "name": "Selo 45",
+    "title": "Lado B",
+    "category": "Cultura e páginas",
+    "test": "flip|B · 7:02",
+    "tags": "música disco faixas"
+  },
+  {
+    "file": "077-guia-31.html",
+    "name": "Guia 31",
+    "title": "A pé pelo centro",
+    "category": "Cultura e páginas",
+    "test": "go;go|13 minutos",
+    "tags": "viagem turismo mapa"
+  },
+  {
+    "file": "078-folha.html",
+    "name": "Folha",
+    "title": "Clube de leitura",
+    "category": "Cultura e páginas",
+    "test": "v2|Cais",
+    "tags": "livros enquete votação"
+  },
+  {
+    "file": "079-vento.html",
+    "name": "Vento",
+    "title": "Postal da serra",
+    "category": "Cultura e páginas",
+    "test": "m=Oi|58 caracteres",
+    "tags": "cartão mensagem"
+  },
+  {
+    "file": "080-arco.html",
+    "name": "Arco",
+    "title": "Mapa das eras",
+    "category": "Cultura e páginas",
+    "test": "j=2|1970",
+    "tags": "linha tempo história"
+  },
+  {
+    "file": "081-terracota.html",
+    "name": "Terracota",
+    "title": "Catálogo de peças",
+    "category": "Cultura e páginas",
+    "test": "k=Tigela|10 cm",
+    "tags": "loja produto personalização design"
+  },
+  {
+    "file": "082-casa-de-cena.html",
+    "name": "Casa de cena",
+    "title": "Ensaio aberto",
+    "category": "Cultura e páginas",
+    "test": "next|2/4",
+    "tags": "teatro roteiro"
+  },
+  {
+    "file": "083-arquivo-8.html",
+    "name": "Arquivo 8",
+    "title": "Coleção de cartazes",
+    "category": "Cultura e páginas",
+    "test": "sort;p0|2003",
+    "tags": "portfólio cartaz design"
+  },
+  {
+    "file": "084-clareira.html",
+    "name": "Clareira",
+    "title": "Festival de inverno",
+    "category": "Cultura e páginas",
+    "test": "b=2|80",
+    "tags": "ingressos evento compra"
+  },
+  {
+    "file": "085-ondas.html",
+    "name": "Ondas",
+    "title": "Rádio de histórias",
+    "category": "Cultura e páginas",
+    "test": "f=102|música",
+    "tags": "rádio sintonia"
+  },
+  {
+    "file": "086-bloco.html",
+    "name": "Bloco",
+    "title": "Mesa de trabalho",
+    "category": "Organização",
+    "test": "add;c0;c0|Concluídos · 1",
+    "tags": "tarefas kanban produtividade"
+  },
+  {
+    "file": "087-foco.html",
+    "name": "Foco",
+    "title": "Cronômetro de sessão",
+    "category": "Organização",
+    "test": "start;pause;reset|0:00",
+    "tags": "timer tempo produtividade"
+  },
+  {
+    "file": "088-revezamento.html",
+    "name": "Revezamento",
+    "title": "Escala da equipe",
+    "category": "Organização",
+    "test": "turn|Seg · Ivo",
+    "tags": "equipe semana escala"
+  },
+  {
+    "file": "089-quadrante.html",
+    "name": "Quadrante",
+    "title": "Urgente ou importante?",
+    "category": "Organização",
+    "test": "u=Depois;add|Agendar",
+    "tags": "prioridades tarefas"
+  },
+  {
+    "file": "090-fita.html",
+    "name": "Fita",
+    "title": "Fila de reprodução",
+    "category": "Organização",
+    "test": "t1|Intervalo",
+    "tags": "playlist ordenar"
+  },
+  {
+    "file": "091-nuvem.html",
+    "name": "Nuvem",
+    "title": "Notas por assunto",
+    "category": "Organização",
+    "test": "memo=Aula;save|Aula",
+    "tags": "notas anotações"
+  },
+  {
+    "file": "092-semaforo.html",
+    "name": "Semáforo",
+    "title": "Estoque mínimo",
+    "category": "Organização",
+    "test": "n=5;out|Repor 1",
+    "tags": "inventário loja"
+  },
+  {
+    "file": "093-lacre.html",
+    "name": "Lacre",
+    "title": "Etiquetas numeradas",
+    "category": "Organização",
+    "test": "s=10|CXD-015",
+    "tags": "impressão lote"
+  },
+  {
+    "file": "094-reuniao.html",
+    "name": "Reunião",
+    "title": "Pauta por duração",
+    "category": "Organização",
+    "test": "add|9:15",
+    "tags": "agenda pauta"
+  },
+  {
+    "file": "095-constancia.html",
+    "name": "Constância",
+    "title": "Sete dias",
+    "category": "Organização",
+    "test": "d0;d1|série 2",
+    "tags": "hábitos rotina"
+  },
+  {
+    "file": "096-fatia.html",
+    "name": "Fatia",
+    "title": "Orçamento do mês",
+    "category": "Organização",
+    "test": "b=1300|-200",
+    "tags": "finanças gastos despesas banco"
+  },
+  {
+    "file": "097-dupla.html",
+    "name": "Dupla",
+    "title": "Sorteio de equipes",
+    "category": "Organização",
+    "test": "go|4 participantes",
+    "tags": "grupos divisão"
+  },
+  {
+    "file": "098-dicionario.html",
+    "name": "Dicionário",
+    "title": "Limpar duplicatas",
+    "category": "Organização",
+    "test": "apply|0 repetições",
+    "tags": "duplicados nomes lista"
+  },
+  {
+    "file": "099-paragrafo.html",
+    "name": "Parágrafo",
+    "title": "Contador de leitura",
+    "category": "Organização",
+    "test": "doc=Oi tudo bem|3 palavras",
+    "tags": "texto palavras"
+  },
+  {
+    "file": "100-arquivo-facil.html",
+    "name": "Arquivo fácil",
+    "title": "Nomes para arquivos",
+    "category": "Organização",
+    "test": "a=Ação nova|acao-nova",
+    "tags": "arquivo slug"
+  },
+  {
+    "file": "101-distancia.html",
+    "name": "Distância",
+    "title": "Contagem regressiva",
+    "category": "Organização",
+    "test": "b=2027-01-15|14 dias",
+    "tags": "calendário datas dias"
+  },
+  {
+    "file": "102-bussola.html",
+    "name": "Bússola",
+    "title": "Decisão ponderada",
+    "category": "Organização",
+    "test": "w=100|A lidera",
+    "tags": "comparação pesos"
+  }
+]

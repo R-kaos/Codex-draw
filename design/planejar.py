@@ -17,6 +17,25 @@ def normalizar(texto):
     return " " + " ".join(re.findall("[a-z0-9]+", ascii_text)) + " "
 
 
+def referencias(pedido):
+    """Busca por palavras inteiras. Não sugere um tema sem correspondência."""
+    path = ROOT / "projetos" / "catalogo.json"
+    if not path.exists():
+        return []
+    ignore = set("a ao as o os e em da de do dos das na no um uma para com por que ou me pra eu quero faz crie fazer site app criar aplicativo pagina sobre".split())
+    termos = set(normalizar(pedido).split()) - ignore
+    opcoes = []
+    for item in json.loads(path.read_text(encoding="utf8")):
+        titulo = set(normalizar(item["title"]).split())
+        tags = set(normalizar(item["tags"] + " " + item["name"]).split())
+        score = len(termos & titulo) * 2 + len(termos & tags)
+        if score:
+            opcoes.append((score, item))
+    opcoes.sort(key=lambda pair: -pair[0])
+    return [{"exemplo": x["title"], "arquivo": "projetos/" + x["file"]}
+            for _, x in opcoes[:3]]
+
+
 def planejar(pedido):
     texto = normalizar(pedido)
     def contem(termo):
@@ -41,6 +60,7 @@ def planejar(pedido):
     fundo, tinta, acao, direcao = ESTILOS[estilo]
     return {
         "perfil": foco["id"],
+        "referencias_locais": referencias(pedido),
         "outras_hipoteses": [x["id"] for x in acertos[:4] if x != foco],
         "confianca": "revisar intenção" if len(acertos) != 1 else "sugestão por palavra-chave",
         "plataforma": "site e aplicativo" if web and app else "aplicativo" if app else "web responsiva",

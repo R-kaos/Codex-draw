@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Índice 102 · Codex-draw</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171817;color:#f6f5ee;font:16px system-ui;padding:clamp(12px,2.6vw,42px);max-width:1700px;margin:auto}
+header,nav,footer,.line{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #494a48;padding-bottom:16px;margin-bottom:20px;font-size:23px;font-weight:700;letter-spacing:-1px}
+small{font:12px monospace;letter-spacing:.06em;color:#c7c8c5}
+header i{color:#d1fc6e;font-style:normal}
+main{display:grid;grid-template-columns:minmax(260px,26%) minmax(0,1fr);gap:2vw}
+h1{font-size:clamp(28px,3.6vw,60px);line-height:1.02;margin:0 0 24px;letter-spacing:-.05em}
+h2{margin:0;font-size:21px;letter-spacing:-.025em}
+button,input,select,summary{font:inherit;color:inherit;background:#232522;min-height:46px;border:1px solid #4f514d;border-radius:9px;cursor:pointer;max-width:100%;padding:8px 12px}
+input,select{width:100%;display:block;margin-bottom:8px}
+:focus-visible{outline:3px solid #cdff7a;outline-offset:1px}
+#items{max-height:55vh;overflow:auto;margin-top:14px}
+#items button{width:100%;text-align:left;border:0;border-top:1px solid #434640;background:none;padding:14px 8px;border-radius:0;display:flex;gap:10px}
+#items button:hover{background:#353735}
+#items button[aria-current=true],#save{color:#151915;background:#d1fc6e}
+#items button[aria-current=true] small{color:inherit}
+#items small{line-height:1.9}
+nav{margin:0 0 12px}
+iframe{background:white;width:100%;height:72vh;border:none;border-radius:8px}
+footer{margin:12px 0}
+#stage.full{position:fixed;inset:0;z-index:10;background:#171817;padding:8px}
+#stage.full iframe{height:calc(100dvh - 72px)}
+#stage.full footer,#stage.full h2{display:none}
+#stage.full nav{justify-content:end}
+textarea{display:block;width:100%;height:40vh;font:14px monospace}
+#mobile{display:none}button:disabled{opacity:.5}
+@media(max-width:740px){main{display:block}header{font-size:20px;margin-bottom:12px;padding-bottom:10px}h1,#items,nav h2{display:none}#mobile{display:block}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:6px}aside>*{min-width:0}#mobile{grid-column:span 2}nav{justify-content:end;margin-bottom:8px}iframe{height:62dvh}nav button{padding:8px 11px}#count{display:none}}
+</style>
+<header><span><i>✳</i> Codex-draw</span><small>102 ESTUDOS / 04</small></header>
+<main><aside>
+<h1>Projetos<br>independentes</h1>
+<input aria-label="Pesquisar projetos" type="search" placeholder="Pesquisar">
+<select id="area" aria-label="Categoria"><option value="">Todas as áreas</option></select>
+<select id="mobile" aria-label="Projetos"></select>
+<small id="count" role="status"></small>
+<div id="items"></div>
+</aside>
+<section id="stage">
+<nav><h2></h2><div class="line"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Próximo">→</button><button id="full">Ampliar</button></div></nav>
+<iframe title="Exemplo selecionado" sandbox="allow-scripts allow-modals"></iframe>
+<footer><small id="id"></small><button id="save">Baixar HTML</button></footer>
+<details><summary>Código-fonte</summary><textarea aria-label="Código do projeto" readonly></textarea></details>
+<p>Os dados da prévia são temporários. Trocar de projeto reinicia o exemplo.</p>
+</section></main>
+<script>
+const data=/*CATALOGO*/[]
+const q=s=>document.querySelector(s),area=q('#area'),mobile=q('#mobile'),items=q('#items')
+let rows=[],idx=0
+for(const a of new Set(data.map(x=>x.category)))area.add(new Option(a,a))
+function select(i){
+ idx=(i+rows.length)%rows.length
+ const x=rows[idx]
+ mobile.selectedIndex=idx
+ Array.from(items.children).forEach((b,j)=>b.setAttribute('aria-current',idx===j))
+ items.scrollTop=Math.max(0,items.children[idx].offsetTop-items.firstChild.offsetTop-100)
+ q('h2').textContent=x.name
+ q('iframe').title=x.title
+ q('iframe').srcdoc=x.html
+ q('textarea').value=x.html
+ q('#id').textContent=x.file.slice(0,3)+' / '+x.name
+ q('details').open=false
+}
+function norm(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function filter(){
+ const terms=norm(q('input').value).trim().split(/\s+/)
+ rows=data.filter(x=>(!area.value||x.category===area.value)&&terms.every(t=>norm([x.name,x.title,x.tags,x.file,x.category].join(' ')).includes(t)))
+ items.replaceChildren();mobile.replaceChildren()
+ rows.forEach((x,i)=>{
+ const label=x.file.slice(0,3)+' · '+x.title
+ mobile.add(new Option(label,i))
+ const b=document.createElement('button')
+ b.innerHTML='<small>'+x.file.slice(0,3)+'</small><span>'+x.title+'</span>'
+ b.onclick=()=>select(i);items.append(b)
+ })
+ q('#count').textContent=rows.length+' de 102'
+ q('#stage').hidden=!rows.length
+ if(rows.length)select(0)
+ else mobile.add(new Option('Sem resultados · limpe a busca'))
+}
+q('input').oninput=filter;area.onchange=filter;mobile.onchange=()=>select(mobile.selectedIndex)
+q('#prev').onclick=()=>select(idx-1);q('#next').onclick=()=>select(idx+1)
+q('#full').onclick=()=>{let expanded=q('#stage').classList.toggle('full');q('#full').textContent=expanded?'Reduzir':'Ampliar';document.body.style.overflow=expanded?'hidden':''}
+q('#save').onclick=()=>{
+ const x=rows[idx],link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([x.html],{type:'text/html;charset=utf-8'}))
+ link.download=x.file;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+}
+if(data.length)filter();else document.querySelector("main").innerHTML="<p>Este arquivo é o molde da galeria. Abra Codex-draw-102.html ou gere a versão portátil com python montar_colecao.py.</p>"
+</script></html>

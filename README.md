@@ -1,8 +1,20 @@
-# Codex-draw · RKAOS Design Engine 0.3.0
+# Codex-draw · RKAOS Design Engine 0.4.0
 
 Um guia de projeto para agentes que recebem pedidos curtos em português. O agente usa o contexto do produto para escolher uma direção, implementar a interação principal e conferir o resultado. A biblioteca funciona localmente. O planejador usa regras de texto e não treina um modelo.
 
-## Galeria para celular
+## Coleção 04 · 102 projetos independentes
+
+[Ver a lista com links para os arquivos](design/projetos/README.md) · [Instruções para agentes](AGENTS.md)
+
+Cada exemplo é um HTML autônomo com uma tarefa específica. Os 102 estudos usam uma base visual comum e lógica própria. São exemplos de front-end com dados de demonstração e estado temporário. Não incluem serviços remotos, instalações nativas ou garantias de desempenho em um aparelho específico.
+
+O planejador reconhece termos de cada projeto. Experimente `python design/planejar.py "site de cinema com assentos"`. Abra o arquivo indicado em design/ antes de adaptar a implementação.
+
+Execute `python montar_colecao.py` para gerar Codex-draw-102.html e Codex-draw-102.zip. O arquivo galeria.html é a fonte do empacotador. Para usar pelo celular abra o HTML gerado, escolha um projeto e toque em Baixar HTML. Sem necessidade de MCP.
+
+Com Playwright e Chromium instalados, execute `python testar_colecao.py` para verificar a ação principal de cada estudo a 320 e 1280 px e `python testar_galeria.py` para conferir busca, navegação e exportação. A variável CHROMIUM aceita o caminho de outro binário. A pasta qa/ recebe as capturas.
+
+## Galeria anterior para celular · 0.3
 
 [Baixar o HTML portátil](https://raw.githubusercontent.com/R-kaos/Codex-draw/main/Codex-draw.html) • [Manual de reutilização](design/studio/USO.md)
 

@@ -26,3 +26,9 @@ Ao corrigir uma falha recorrente na biblioteca, registre a condição, exemplo m
 Para tarefas de implementação, consulte design/studio/USO.md. Escolha o fluxo pelo objetivo, depois o tema. Identifique o que o pedido exige além do protótipo. Use a composição como ponto de partida e personalize textos, dados, hierarquia e arte. Não entregue rótulos de teste como conteúdo real. Não importe a galeria inteira para o produto.
 
 Ao integrar um efeito, registre o benefício, confira a alternativa sem GPU e teste movimento reduzido. Para app nativo traduza o comportamento para componentes da plataforma. Os modelos da galeria são web. A galeria funciona sem MCP.
+
+## Referências independentes 0.4
+
+Consulte design/projetos/README.md ou o campo referencias_locais do planejador. Os caminhos de resposta são relativos à pasta do planejador. Abra o HTML candidato e compare o comportamento desejado com a ação de teste registrada em design/projetos/catalogo.json. A parte à esquerda de | contém cliques ou campos separados por ponto e vírgula. A parte à direita é um trecho esperado do resultado.
+
+Exemplos de escolha por intenção: use a planta do Cine Aurora para seleção espacial, o menu Sabores para filtros, o painel Bloco para organizar uma fila por etapas e o verificador Farol para testar contraste. Se o pedido exigir uma solução diferente, componha algo original. Não copie cabeçalhos do catálogo, marcas de demonstração ou limitações artificiais para o produto do usuário. Teste a tarefa real e o caminho de recuperação. Para incluir um novo estudo, mantenha o arquivo autônomo e defina o que comprova uma interação inédita.

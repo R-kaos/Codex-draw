@@ -43,3 +43,7 @@ with tempfile.TemporaryDirectory() as d:
     assert subprocess.run(cmd,capture_output=True).returncode!=0
     assert data==doc.read_text(encoding='utf8')
 print(f'OK • {len(casos)} pedidos, {len(ESTILOS)} paletas, instalação e repetição')
+
+assert 'cine-aurora' in planejar('site de cinema com assentos')['referencias_locais'][0]['arquivo']
+assert '035-' in planejar('resistores em paralelo')['referencias_locais'][0]['arquivo']
+assert not planejar('faz um site')['referencias_locais']
