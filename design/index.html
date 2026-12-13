@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RKAOS • Estudos de interface</title>
+<style>
+*{box-sizing:border-box}
+body{background:#151618;color:#fafafa;margin:0 auto;padding:4vw;max-width:1300px;font:16px/1.5 system-ui}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header{border-bottom:1px solid #454545;padding-bottom:16px}
+small,header{font: bold 13px monospace;letter-spacing:.08em}
+h1{font-size:clamp(32px,5vw,72px);letter-spacing:-.055em;line-height:1.05}
+button{font:inherit;min-height:48px;padding:8px 16px;color:inherit;border:1px solid;border-radius:32px;background:none;cursor:pointer}
+button:focus-visible,summary:focus-visible{outline:3px solid #0088df;outline-offset:3px}
+[aria-pressed=true]{color:#151618;background:#d2f895;border-color:transparent}
+section{margin:24px 0;padding:clamp(20px,5vw,72px);color:#171612;background:#f2ebe0}
+#site{position:relative;overflow:hidden;isolation:isolate}
+svg{position:absolute;width:62%;height:100%;right:-10%;top:0;z-index:-1}
+h2{font:normal clamp(54px,8vw,116px)/.91 Georgia;letter-spacing:-.065em;margin:.4em 0}
+#app{background:#e0edea;max-width:540px;margin-inline:auto}
+#app h2{font:600 32px system-ui;letter-spacing:-.04em}
+#app button[aria-pressed=true]{background:#153f38;color:white}
+details{border-top:1px solid #91aaa5}
+summary{cursor:pointer;padding:18px 0;font-weight:600}
+strong{float:right;font-variant-numeric:tabular-nums}
+aside{max-width:65ch;color:#ccc}
+@media(max-width:700px){svg{position:static;width:100%;height:170px}header{gap:18px}button{font-size:15px}}
+</style>
+<header>RKAOS / DESIGN ENGINE<nav aria-label="Exemplos"><button aria-pressed="true">Site</button><button aria-pressed="false">Aplicativo</button></nav></header>
+<main><h1>Estudos de interface</h1>
+<section id="site">
+<small>01 / FESTIVAL DE SOM</small>
+<h2>Campo<br><i>Sonoro</i></h2>
+<svg viewBox="0 0 500 420" aria-hidden="true"></svg>
+<p aria-live="polite" id="show">18h · Quarteto Horizonte</p>
+<button id="next">Próximo show →</button>
+</section>
+<section hidden id="app">
+<small>02 / DIÁRIO ESCOLAR</small><h2>Minhas notas</h2>
+<div class="row"><button aria-pressed="true">Todas</button><button aria-pressed="false">Abaixo de 60</button></div>
+<p id="total" role="status"></p>
+<details><summary><strong>78</strong>Matemática</summary>22 + 24 + 32 pontos</details>
+<details><summary><strong>54</strong>Física</summary>16 + 18 + 20 pontos</details>
+<details><summary><strong>86</strong>Português</summary>26 + 25 + 35 pontos</details>
+</section>
+<aside><small>DADOS FICTÍCIOS</small><p id="note">O desenho muda com a atração. O horário e o botão ficam no mesmo lugar para facilitar a comparação.</p></aside></main>
+<script>
+const get = selector => document.querySelector(selector);
+function choose(selector, action){
+ const buttons=document.querySelectorAll(selector);
+ buttons.forEach((button,i)=>button.onclick=()=>{
+   buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
+   action(i);
+ });
+}
+const original=get('#note').textContent;
+choose('nav button',i=>{
+ get('#site').hidden=!!i;
+ get('#app').hidden=!i;
+ get('#note').textContent=i?'As notas ficam alinhadas à direita. Toque na matéria para conferir a soma sem sair da lista.':original;
+});
+choose('.row button',filter);
+function filter(i){
+ let n=0;
+ document.querySelectorAll('details').forEach(row=>{
+   row.hidden=!!i && Number(row.querySelector('strong').textContent)>=60;
+   if(!row.hidden)n++;
+ });
+ get('#total').textContent=n===1?'1 matéria':n+' matérias';
+}
+filter(0);
+const shows=['18h · Quarteto Horizonte','20h · Trio Lunar','22h · Maré Alta'];
+let current=0;
+function draw(){
+ get('svg').innerHTML=Array.from({length:46},(_,j)=>
+ '<ellipse cx="'+(130+j*5)+'" cy="210" rx="99" ry="181" transform="rotate('+(j*(2+current)+15)+' '+(130+j*5)+' 210)" fill="none" stroke="'+['#c03b13','#204abb','#12664c'][current]+'" stroke-width="2"/>').join('');
+}
+draw();
+get('#next').onclick=()=>{
+ current=(current+1)%shows.length;
+ get('#show').textContent=shows[current];
+ draw();
+};
+</script></html>
