@@ -1,7 +1,7 @@
 /* RKAOS Geometry · opt in with og-scope + og-control. No global reset, theme or motion. */
 .og-scope {
  --og-space-1:4px;--og-space-2:8px;--og-space-3:12px;--og-space-4:16px;--og-space-5:24px;--og-space-6:32px;--og-space-7:48px;--og-space-8:64px;
- --og-target:44px;--og-height:44px;--og-radius:12px;--og-icon:20px;--og-base:16px;--og-gap:8px;--og-min-inset:4px;--og-cut-factor:.2146018366;
+ --og-target:44px;--og-height:44px;--og-radius:12px;--og-icon:20px;--og-base:16px;--og-gap:8px;--og-min-inset:4px;--og-border:0px;--og-cut-factor:.2146018366;
 }
 .og-scope .og-control {
  --og-r:min(var(--og-radius),calc(var(--og-height) / 2));
@@ -11,11 +11,11 @@
  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:var(--og-gap);
  min-block-size:max(var(--og-target),var(--og-height));min-inline-size:var(--og-target);max-inline-size:100%;
  padding-block:var(--og-space-2);padding-inline:var(--og-start) var(--og-end);
- border-radius:var(--og-r);font:inherit;line-height:1.25;white-space:normal;text-align:center;
+ border-radius:var(--og-r);white-space:normal;text-align:center;
 }
 .og-scope .og-control[data-og-shape="pill"] {
  --og-r:calc(max(var(--og-target),var(--og-height)) / 2);
- --og-icon-pad:max(var(--og-min-inset),calc(var(--og-r) - var(--og-icon) / 2));
+ --og-icon-pad:max(var(--og-min-inset),calc(var(--og-r) - var(--og-icon) / 2 - var(--og-border)));
  min-inline-size:max(var(--og-target),var(--og-height));
 }
 .og-scope .og-control[data-og-start="icon"]{--og-start:var(--og-icon-pad)}
@@ -27,6 +27,6 @@
 .og-scope .og-icon{inline-size:var(--og-icon);block-size:var(--og-icon);flex:0 0 var(--og-icon);display:block}
 .og-scope .og-icon-only{inline-size:max(var(--og-height),var(--og-target));padding-inline:0;flex:none}
 .og-scope .og-control:focus-visible{outline:2px solid var(--og-focus,currentColor);outline-offset:3px}
-.og-scope .og-nest{--og-outer:24px;--og-inset:8px;box-sizing:border-box;border-radius:var(--og-outer);padding:var(--og-inset)}
-.og-scope .og-nest>.og-inner{border-radius:max(0px,calc(var(--og-outer) - var(--og-inset)))}
+.og-scope .og-nest{--og-outer:24px;--og-inset:8px;--og-nest-border:0px;box-sizing:border-box;border-radius:var(--og-outer);padding:var(--og-inset)}
+.og-scope .og-nest>.og-inner{border-radius:max(0px,calc(var(--og-outer) - var(--og-inset) - var(--og-nest-border)))}
 @media (forced-colors:active){.og-scope .og-control:focus-visible{outline-color:Highlight}}
