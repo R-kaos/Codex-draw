@@ -22,3 +22,7 @@ Use a biblioteca do produto quando possível. Cada linha descreve uma condição
 | Reprodução | Iniciar sob demanda, pausar, oferecer legenda | Movimento reduzido e áudio indisponível |
 | Carrossel | Próximo e anterior explícitos, posição atual | Conteúdo não avança enquanto alguém lê |
 | Compositor | Permitir quebra de linha, envio e edição | Teclado virtual, texto longo e rotação |
+
+## Geometria de controles
+
+Use [o módulo opt-in](geometria/README.md) para variantes texto/ícone, cápsulas, campos arredondados e contornos aninhados. O módulo não substitui os contratos de interação da tabela acima; preserve nome acessível, estado, área de toque, foco e a possibilidade de quebra de texto.

@@ -1,0 +1,21 @@
+'use strict';
+const assert=require('node:assert/strict'),G=require('./geometria.js');let n=0;
+function test(name,fn){fn();n++;console.log('OK',name)}
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,[a,b].join(' != '));
+test('40 px pill uses finite 20 radius',()=>assert.equal(G.radius({width:160,height:40,shape:'pill'}),20));
+test('radius limited by narrow width',()=>assert.equal(G.radius({width:20,height:40,shape:'pill'}),10));
+test('rounded rectangle clips oversized radius',()=>assert.equal(G.radius({width:120,height:40,radius:999,shape:'round'}),20));
+test('video quarter-circle area',()=>near(G.cornerCut(20),400*(1-Math.PI/4)));
+test('4.292 px area-equivalent text shift',()=>near(G.textCorrection(20),4.292036732051034));
+test('concentric 24 px icon, 40 px pill',()=>{const r=G.geometry({height:40,width:180,icon:24});assert.equal(r.paddingStart,8);near(r.paddingEnd,20.292036732051034);assert.ok(r.concentric)});
+test('leading and trailing mirror',()=>{const a=G.geometry(),b=G.geometry({start:'text',end:'icon'});near(a.paddingStart,b.paddingEnd);near(a.paddingEnd,b.paddingStart)});
+test('text-only symmetric',()=>{const a=G.geometry({start:'text',end:'text'});near(a.paddingStart,a.paddingEnd)});
+test('wrapped text disables correction',()=>{const a=G.geometry({wrap:true,start:'text'});assert.equal(a.paddingStart,16);assert.equal(a.textCorrection,0);assert.equal(a.concentric,false)});
+test('non-pill icon not forced into corner',()=>assert.equal(G.geometry({shape:'round',radius:10}).iconPadding,16));
+test('concentric unavailable when icon too large',()=>assert.equal(G.geometry({height:40,icon:40}).concentric,false));
+test('nested 24 minus 8',()=>assert.equal(G.nestedRadius(24,8),16));
+test('nested radius never negative',()=>assert.equal(G.nestedRadius(4,8),0));
+test('audit tolerance',()=>{assert.equal(G.audit({outer:24,inset:8,inner:16.4}).passes,true);assert.equal(G.audit({outer:24,inset:8,inner:17}).passes,false)});
+test('invalid dimensions rejected',()=>{for(const v of [NaN,Infinity,-1,'20'])assert.throws(()=>G.textCorrection(v),RangeError);assert.throws(()=>G.geometry({height:0}),RangeError);assert.throws(()=>G.geometry({start:'other'}),RangeError)});
+test('narrow or oversize content reports shortage',()=>assert.equal(G.geometry({width:44,height:44,icon:32,base:24}).fitsIcon,false));
+console.log(n+' geometry checks passed');

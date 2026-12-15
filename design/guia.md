@@ -41,3 +41,7 @@ Exemplo de chat: ao enviar, mantenha a mensagem visível com estado pendente. Em
 - Site — Crie a página de [produto] para [público]. Demonstre [benefício] com uma interação verificável. Compare duas hierarquias e implemente a mais clara. Teste a ação principal em rede lenta.
 - App — Implemente [fluxo] em [plataforma]. Preserve [regras]. Modele os estados e prove que voltar, girar e tentar novamente mantêm [dados].
 - Auditoria — Reproduza [tarefa]. Liste obstáculos por impacto, corrija os reproduzíveis e compare as mesmas vistas antes e depois.
+
+## Geometria óptica e espaçamento
+
+Consulte [Geometria óptica](geometria/README.md) para calcular raios efetivos, concentricidade de ícone, compensação inicial de texto e contornos encaixados. A escala proposta complementa, não substitui, os tokens aprovados. Use propriedades lógicas, preserve alvos e conteúdo ampliado; escolha a variante de quebra em componentes que crescem. Valide no conteúdo e na fonte reais.

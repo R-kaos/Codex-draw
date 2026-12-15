@@ -11,3 +11,7 @@ Classifique cada item como demonstrado, pendente ou não aplicável e anexe evid
 7. **Revisão final** — Repita as verificações afetadas. Registre fluxo, dispositivo ou simulador, problema, correção e evidência. Se faltou acesso ao aparelho, limite a conclusão ao simulador.
 
 Exemplo de evidência válida: “A 320 px o preço cobria o botão. Permiti quebra da linha e repeti a seleção com o nome mais longo. O botão permaneceu visível.” Use apenas resultados observados.
+
+## Auditoria geométrica (quando aplicável)
+
+Compare raios efetivos, centro do ícone com o centro da curva e padding nas duas extremidades. A compensação de área não é prova de equilíbrio visual. Registre as dimensões e exceções de texto longo/RTL, confira fonte ampliada e foco, e compare as mesmas capturas. Consulte [o módulo](geometria/README.md) para testes e tolerância inicial de contornos uniformes.

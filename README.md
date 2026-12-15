@@ -2,6 +2,12 @@
 
 Um guia de projeto para agentes que recebem pedidos curtos em português. O agente usa o contexto do produto para escolher uma direção, implementar a interação principal e conferir o resultado. A biblioteca funciona localmente. O planejador usa regras de texto e não treina um modelo.
 
+## Geometria óptica 1.0 · módulo independente
+
+[Guia e fórmulas](design/geometria/README.md) · [Laboratório](design/geometria/laboratorio.html) · [CSS](design/geometria/geometria.css) · [Motor JS](design/geometria/geometria.js)
+
+Use quando a composição exigir compensação óptica de texto/ícone, raios concêntricos ou revisão de espaçamentos. A adoção é opt-in e não modifica projetos existentes. Testes numéricos: `node design/geometria/testar.cjs`.
+
 ## Edição 07 · Atlas e Matéria
 
 [Guia e comparação visual](design/edicao/README.md) · [Pedido curto](design/edicao/ramos.txt) · [Direção de arte](design/edicao/direcao.txt) · [Componentes interativos](design/edicao/pecas.js) · [Cenas](design/atlas/cena/materia/main.js)
